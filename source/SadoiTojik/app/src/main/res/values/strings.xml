@@ -1,0 +1,12 @@
+<resources>
+<string name="app_name">Садои тоҷик — TTS</string>
+<style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:windowActionModeOverlay">true</item><item name="android:colorAccent">#7EE4CF</item>
+<item name="android:windowLightStatusBar">false</item><item name="android:windowLightNavigationBar">false</item>
+<item name="android:statusBarColor">#0B1422</item><item name="android:navigationBarColor">#0B1422</item>
+<item name="android:windowBackground">#0B1422</item><item name="android:colorBackground">#0B1422</item>
+<item name="android:textColorPrimary">#F5F8FC</item><item name="android:textColorSecondary">#B8C8DA</item>
+<item name="android:windowSoftInputMode">adjustResize</item>
+<item name="android:forceDarkAllowed">false</item>
+</style>
+</resources>

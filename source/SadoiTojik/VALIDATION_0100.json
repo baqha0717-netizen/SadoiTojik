@@ -1,0 +1,17 @@
+{
+  "version": "0.10.0",
+  "version_code": 26,
+  "package": "tj.aminjon.sadoi",
+  "apk_bytes": 174322047,
+  "apk_sha256": "f767862de263ff1b7cec1e95fe9c7b7da7b28fd09d7a0077e2dafcde98a51fc1",
+  "new_voice_id": "tg-TJ-Neural",
+  "same_update_certificate": true,
+  "models_verified_in_final_apk": true,
+  "original_recording_in_apk": false,
+  "physical_android_tested": false,
+  "human_listened": false,
+  "real_java_inference_checks": 87,
+  "host_service_routing_checks": 744,
+  "model_pipeline": "MMS-TTS Tajik + OpenVoice V2 fixed tone embeddings; no training",
+  "packed_weights": "float16 storage, float32 inference"
+}

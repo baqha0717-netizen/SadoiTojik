@@ -1,0 +1,7 @@
+PASS 52 release 070 codec/cancellation/pause/PCM checks
+PASS 19 backup/restore/undo/privacy checks (host preference stand-in)
+Native host hot switch: median_ms=2 p95_ms=3; Android playback not measured
+Firdavs punctuation plain_bytes=143280 paused_bytes=191280
+Firuz punctuation plain_bytes=134880 paused_bytes=182880
+Safarhuja punctuation plain_bytes=133200 paused_bytes=181200
+PASS 209 real RHVoice release 070 checks

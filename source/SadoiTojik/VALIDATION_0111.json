@@ -1,0 +1,44 @@
+{
+  "version": "0.11.1",
+  "version_code": 29,
+  "package": "tj.aminjon.sadoi",
+  "apk_bytes": 22412613,
+  "previous_apk_bytes": 172233087,
+  "apk_sha256": "8622dcc658b96bda6f6adb483dab78a3e571660e03ac0dd04283ec340d793f81",
+  "same_update_certificate": true,
+  "preserved_native_files_checked": 101,
+  "native_voice_assets_and_jni_byte_identical": true,
+  "neural_models_and_runtime_absent": true,
+  "available_models": [
+    "Firdavs",
+    "Firuz",
+    "Safarhuja"
+  ],
+  "removed_identifier_alias": "tg-TJ-Neural redirects to Firdavs, not advertised",
+  "retired_dictionary_scopes": "retained, disabled; user can reassign",
+  "physical_android_tested": false,
+  "host_tests": {
+    "collections-test.log": [
+      "PASS 69575 collection/migration/backup/scope/filter/PCM checks"
+    ],
+    "removal-test.log": [
+      "PASS 20 removed voice cleanup/settings migration checks"
+    ],
+    "service-test.log": [
+      "PASS 728 real-service routing/PCM-callback/rejection/privacy checks (host fake audio backend)"
+    ],
+    "diagnostic-test.log": [
+      "PASS 28 diagnostic behavior checks",
+      "PASS 76 Tajik-only locale/voice checks",
+      "PASS 64 Tajik symbol checks; mapped code points=134",
+      "PASS 68 emotion and Tajik reading checks; emoji names=3091",
+      "PASS 34 Tajik-only text checks",
+      "PASS 29 dictionary and speech-style checks"
+    ],
+    "native-backup-test.log": [
+      "PASS 52 release 070 codec/cancellation/pause/PCM checks",
+      "PASS 19 backup/restore/undo/privacy checks (host preference stand-in)",
+      "PASS 209 real RHVoice release 070 checks"
+    ]
+  }
+}

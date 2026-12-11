@@ -1,0 +1,6 @@
+PASS 28 diagnostic behavior checks
+PASS 76 Tajik-only locale/voice checks
+PASS 64 Tajik symbol checks; mapped code points=134
+PASS 68 emotion and Tajik reading checks; emoji names=3091
+PASS 34 Tajik-only text checks
+PASS 29 dictionary and speech-style checks

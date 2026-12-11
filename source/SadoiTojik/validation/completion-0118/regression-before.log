@@ -1,0 +1,3 @@
+Exception in thread "main" java.lang.AssertionError: unsupported language-only request rejected and completed
+	at tj.aminjon.sadoi.ServiceRoutingTest.check(ServiceRoutingTest.java:9)
+	at tj.aminjon.sadoi.ServiceRoutingTest.main(ServiceRoutingTest.java:46)

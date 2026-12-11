@@ -1,0 +1,11 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'tj.aminjon.sadoi'
+    compileSdk 35
+    defaultConfig { applicationId 'tj.aminjon.sadoi'; minSdk 29; targetSdk 35; versionCode 36; versionName '0.11.8' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    packaging { jniLibs { useLegacyPackaging true } }
+    buildTypes { release { minifyEnabled false } }
+}
+
+

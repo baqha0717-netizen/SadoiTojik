@@ -1,0 +1,2 @@
+[0.001s][warning][perf,memops] Cannot use file /tmp/hsperfdata_agent/6 because it is locked by another process (errno = 11)
+PASS 458784 volume/PCM16 bounds/RMS/streaming/cancellation/backup checks; quiet RMS ratio=1.2500030700860674

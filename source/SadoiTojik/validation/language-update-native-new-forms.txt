@@ -1,0 +1,4 @@
+PASS Firdavs new orthography native PCM bytes=1145760 rms=2919.531749435243
+PASS Firuz new orthography native PCM bytes=1089120 rms=2468.334218087638
+PASS Safarhuja new orthography native PCM bytes=1151040 rms=2365.1756674989274
+PASS native synthesis for all 3 voices; physical Android listening not tested

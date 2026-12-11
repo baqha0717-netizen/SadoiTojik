@@ -1,0 +1,26 @@
+{
+  "version": "0.11.4",
+  "version_code": 32,
+  "package": "tj.aminjon.sadoi",
+  "apk_bytes": 22425085,
+  "apk_sha256": "d97e3c0829fab871cac6c21685f7ce7a401d436b7e01c189a94cacdef0f4f901",
+  "unchanged_voice_language_and_native_files": 103,
+  "voices": [
+    "Firdavs",
+    "Firuz",
+    "Safarhuja"
+  ],
+  "builtin_entries": 3286,
+  "checks": {
+    "builtin_browser_reading_isolation": 13120,
+    "service_with_fake_audio": 735,
+    "collections_tone_backup": 69579,
+    "edited_table_regression": 42529,
+    "text_options": 153,
+    "diagnostics": 299
+  },
+  "physical_android_tested": false,
+  "dex_count": 1,
+  "signing_certificate_matches_previous": true,
+  "mms_added": false
+}

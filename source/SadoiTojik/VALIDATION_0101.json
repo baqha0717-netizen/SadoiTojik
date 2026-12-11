@@ -1,0 +1,50 @@
+{
+  "version": "0.10.1",
+  "version_code": 27,
+  "apk_bytes": 172224895,
+  "apk_sha256": "23e637aedf9d74f5549a164fc3a489ffe8fae3a14113b38a41ad3b85c58a0ba8",
+  "same_update_certificate": true,
+  "packaged_models_verified": true,
+  "physical_android_tested": false,
+  "human_listened": false,
+  "benchmark_environment": "Host Java, ORT 1.20, CPU, 256MiB Java heap; no Android device",
+  "first_pcm_62_chars_ms": {
+    "old_uncached": [
+      2224,
+      2328
+    ],
+    "new_uncached": [
+      1190
+    ],
+    "new_cached": [
+      1
+    ]
+  },
+  "playback_simulator": "500ms output backpressure buffer; inferred PCM underflow, not speaker recording",
+  "old_playback": "PLAYBACK first_ms=1884 internal_underflow_ms=2583 audio_ms=12968",
+  "new_playback": "PLAYBACK first_ms=945 internal_underflow_ms=0 audio_ms=13711",
+  "waveform_equivalence_fft": [
+    {
+      "samples": 1024,
+      "waveform_correlation": 1.0,
+      "relative_rms_error": 3.255045157857239e-05
+    },
+    {
+      "samples": 22050,
+      "waveform_correlation": 1.0,
+      "relative_rms_error": 0.00015097939467523247
+    },
+    {
+      "samples": 66150,
+      "waveform_correlation": 0.9999998807907104,
+      "relative_rms_error": 0.00015193040599115193
+    }
+  ],
+  "tests": {
+    "real_java_neural_inference_checks": 91,
+    "independent_direct_dft_comparisons": 42,
+    "cancel_races_and_cache_immutability": 13,
+    "host_service_routing": 744
+  },
+  "cache": "RAM only; <=2MiB / 64 clips; no raw text keys; volume applied after cache"
+}

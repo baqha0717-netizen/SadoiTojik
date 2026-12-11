@@ -1,0 +1,21 @@
+{
+  "version": "0.11.7",
+  "version_code": 35,
+  "package": "tj.aminjon.sadoi",
+  "apk_bytes": 22429181,
+  "apk_sha256": "92ae033b844da306fbbe704945ad64ad1199cd16e4d669077422ea80af762b7e",
+  "unchanged_voice_language_native_files": 103,
+  "checks": {
+    "phone_tail": 20092,
+    "service_with_fake_audio": 1203,
+    "text_options": 153,
+    "time_decimals": 60,
+    "diagnostics": 299,
+    "dictionary_tables": 42529,
+    "collections_tone_backup": 69579
+  },
+  "physical_android_tested": false,
+  "dex_count": 1,
+  "compatible_signing_key": true,
+  "mms_added": false
+}

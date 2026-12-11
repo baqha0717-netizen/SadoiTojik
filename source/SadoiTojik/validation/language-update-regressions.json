@@ -1,0 +1,42 @@
+[
+  {
+    "script": "test_text_options.py",
+    "returncode": 0,
+    "pass_lines": [
+      "PASS 153 emoji filter/phone modes/number boundaries/backup schema checks"
+    ]
+  },
+  {
+    "script": "test_symbol_selection.py",
+    "returncode": 0,
+    "pass_lines": [
+      "PASS 592 per-symbol selection/Unicode/prosody/screen-reader labels/backup checks"
+    ]
+  },
+  {
+    "script": "test_diagnostics.py",
+    "returncode": 0,
+    "pass_lines": [
+      "PASS 28 diagnostic behavior checks",
+      "PASS 76 Tajik-only locale/voice checks",
+      "PASS 64 Tajik symbol checks; mapped code points=134",
+      "PASS 68 emotion and Tajik reading checks; emoji names=3091",
+      "PASS 34 Tajik-only text checks",
+      "PASS 29 dictionary and speech-style checks"
+    ]
+  },
+  {
+    "script": "test_edited_dictionaries.py",
+    "returncode": 0,
+    "pass_lines": [
+      "PASS 42529 checks against edited dictionary tables, including 1440 clock times"
+    ]
+  },
+  {
+    "script": "test_service_routing.py",
+    "returncode": 0,
+    "pass_lines": [
+      "PASS 728 real-service routing/PCM-callback/rejection/privacy checks (host fake audio backend)"
+    ]
+  }
+]

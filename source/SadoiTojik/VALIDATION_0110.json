@@ -1,0 +1,42 @@
+{
+  "version": "0.11.0",
+  "version_code": 28,
+  "package": "tj.aminjon.sadoi",
+  "apk_bytes": 172233087,
+  "apk_sha256": "bbc97a08ca495ee82f5ea97589c5f3f938283cafcad4d59e03432e31d7c516e1",
+  "same_update_certificate": true,
+  "neural_models_verified_unchanged": true,
+  "four_abis": true,
+  "internet_permission": false,
+  "physical_android_tested": false,
+  "talkback_jieshuo_ui_tested": false,
+  "host_tests": {
+    "collections-test.log": [
+      "PASS 69572 collection/migration/backup/scope/filter/PCM checks"
+    ],
+    "service-test.log": [
+      "PASS 748 real-service routing/PCM-callback/rejection/privacy checks (host fake audio backend)"
+    ],
+    "diagnostic-test.log": [
+      "PASS 28 diagnostic behavior checks",
+      "PASS 103 Tajik-only locale/voice checks",
+      "PASS 64 Tajik symbol checks; mapped code points=134",
+      "PASS 68 emotion and Tajik reading checks; emoji names=3091",
+      "PASS 34 Tajik-only text checks",
+      "PASS 29 dictionary and speech-style checks"
+    ],
+    "backup-test.log": [
+      "PASS 52 release 070 codec/cancellation/pause/PCM checks",
+      "PASS 19 backup/restore/undo/privacy checks (host preference stand-in)"
+    ],
+    "volume-test.log": [
+      "PASS 458784 volume/PCM16 bounds/RMS/streaming/cancellation/backup checks; quiet RMS ratio=1.2500030700860674"
+    ]
+  },
+  "features": [
+    "32 independently enabled dictionary collections, up to 10000 total rules",
+    "voice-scoped precedence; bounded prefix-tree lookup; paged editor/search",
+    "JSON v2 catalog and backup v2; import legacy JSON/TXT and backup v1; undo",
+    "optional streaming bass/brightness/contrast; bit-exact bypass; single volume pass"
+  ]
+}

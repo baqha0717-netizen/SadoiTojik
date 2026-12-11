@@ -1,0 +1,26 @@
+Садои тоҷик 0.2.0 — компоненты сторонних авторов
+
+RHVoice 1.18.4, Copyright Olga Yakovleva and contributors.
+https://github.com/RHVoice/RHVoice/tree/1.18.4
+Модификация: отключены сетевой менеджер пакетов и его два JNI-метода;
+библиотеки пересобраны с Android NDK r28c для страниц 16 КБ.
+Соответствующие исходники и инструкции включены в Source.zip.
+
+Голос Firdavs и языковые данные Tajik получены из предоставленного
+пользователем RHVoice-voice-Tajik-Firdavs-4.0.1001.12.nvda-addon.
+Автор согласно manifest.ini: Contributors to the RHVoice project.
+Акустические модели и языковые файлы сохранены без изменений.
+Изменения voice.params описаны в third_party/soft-profile-060.
+В исходном дополнении отдельного файла лицензии нет; приведённая ниже
+лицензия кода не заменяет условия правообладателя голосовых данных.
+
+
+Оригинальный manifest.ini
+name = RHVoice-voice-Tajik-Firdavs
+summary = "RHVoice Firdavs, Tajik voice"
+description = """RHVoice Firdavs, Tajik voice"""
+author = Contributors to the RHVoice project <rhvoice@rhvoice.org>
+url = https://rhvoice.org
+version = 4.0.1001.12
+minimumNVDAVersion = 2021.1.0
+lastTestedNVDAVersion = 2099.4.0

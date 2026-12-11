@@ -1,0 +1,11 @@
+02_Symbols_Effective.txt: изменено значений 2; добавлено ключей 0; удалено 0
+04_Letters.txt: изменено значений 94; добавлено ключей 0; удалено 0
+05_Emoji_Label_Aliases.txt: изменено значений 1604; добавлено ключей 0; удалено 0
+07_Emoji_Effective_Sequences.txt: изменено значений 802; добавлено ключей 0; удалено 0
+08_Emoji_Inline_Aliases.txt: изменено значений 6464; добавлено ключей 0; удалено 0
+14_Language_Hints_TJ.txt: изменено значений 0; добавлено ключей 6; удалено 6
+16_Emoji_Original_Names.txt: изменено значений 802; добавлено ключей 0; удалено 0
+17_Emoji_Original_Aliases.txt: изменено значений 1602; добавлено ключей 0; удалено 0
+cldr-tg-annotations.txt: перенесено значений в CLDR 623
+cldr-tg-territories.txt: перенесено значений в CLDR 35
+cldr-tg-derived.txt: перенесено значений в CLDR 2010

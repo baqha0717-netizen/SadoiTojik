@@ -1,0 +1,118 @@
+{
+  "version": "0.11.3",
+  "version_code": 31,
+  "package": "tj.aminjon.sadoi",
+  "native_intonation_checks": 102,
+  "unchanged_acoustic_and_native_files": 71,
+  "phone_tested": false,
+  "linguistic_listening_review": false,
+  "pitch_estimator": "40ms autocorrelation frames, voiced tail medians; indicative measurements, not linguistic validation",
+  "pitch_measurements": [
+    {
+      "voice": "Firdavs",
+      "phrase": 1,
+      "old_tail_hz": 87.0,
+      "new_tail_hz": 97.6,
+      "tail_shift_semitones": 1.99
+    },
+    {
+      "voice": "Firdavs",
+      "phrase": 2,
+      "old_tail_hz": 87.0,
+      "new_tail_hz": 96.4,
+      "tail_shift_semitones": 1.78
+    },
+    {
+      "voice": "Firdavs",
+      "phrase": 3,
+      "old_tail_hz": 77.7,
+      "new_tail_hz": 96.4,
+      "tail_shift_semitones": 3.74
+    },
+    {
+      "voice": "Firdavs",
+      "phrase": 4,
+      "old_tail_hz": 80.0,
+      "new_tail_hz": 113.5,
+      "tail_shift_semitones": 6.05
+    },
+    {
+      "voice": "Firdavs",
+      "phrase": 5,
+      "old_tail_hz": 94.7,
+      "new_tail_hz": 97.0,
+      "tail_shift_semitones": 0.42
+    },
+    {
+      "voice": "Firuz",
+      "phrase": 1,
+      "old_tail_hz": 81.6,
+      "new_tail_hz": 100.0,
+      "tail_shift_semitones": 3.51
+    },
+    {
+      "voice": "Firuz",
+      "phrase": 2,
+      "old_tail_hz": 81.6,
+      "new_tail_hz": 108.1,
+      "tail_shift_semitones": 4.86
+    },
+    {
+      "voice": "Firuz",
+      "phrase": 3,
+      "old_tail_hz": 81.6,
+      "new_tail_hz": 99.4,
+      "tail_shift_semitones": 3.41
+    },
+    {
+      "voice": "Firuz",
+      "phrase": 4,
+      "old_tail_hz": 92.0,
+      "new_tail_hz": 98.8,
+      "tail_shift_semitones": 1.23
+    },
+    {
+      "voice": "Firuz",
+      "phrase": 5,
+      "old_tail_hz": 86.0,
+      "new_tail_hz": 126.0,
+      "tail_shift_semitones": 6.61
+    },
+    {
+      "voice": "Safarhuja",
+      "phrase": 1,
+      "old_tail_hz": 87.9,
+      "new_tail_hz": 98.8,
+      "tail_shift_semitones": 2.02
+    },
+    {
+      "voice": "Safarhuja",
+      "phrase": 2,
+      "old_tail_hz": 87.9,
+      "new_tail_hz": 98.8,
+      "tail_shift_semitones": 2.02
+    },
+    {
+      "voice": "Safarhuja",
+      "phrase": 3,
+      "old_tail_hz": 84.2,
+      "new_tail_hz": 96.4,
+      "tail_shift_semitones": 2.34
+    },
+    {
+      "voice": "Safarhuja",
+      "phrase": 4,
+      "old_tail_hz": 84.2,
+      "new_tail_hz": 109.6,
+      "tail_shift_semitones": 4.56
+    },
+    {
+      "voice": "Safarhuja",
+      "phrase": 5,
+      "old_tail_hz": 94.7,
+      "new_tail_hz": 123.1,
+      "tail_shift_semitones": 4.54
+    }
+  ],
+  "apk_sha256": "5f7bdc960a85b4834529347bc22094360a1693d70b87b71d2442f2793859446d"
+}

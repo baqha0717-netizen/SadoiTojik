@@ -1,0 +1,10 @@
+PASS 15 Firdavs integration checks; sampleRate=24000; duration=12.52; peak=19404; rms=2978.385244002968
+Firuz duration=8.145 RMS=2588.081199488394
+Safarhuja duration=8.91 RMS=2586.72166165092
+PASS 28 new-voice native integration checks
+PASS 29 live native cache checks; repeated warm selection max_ms=0; opens before close=2
+Firdavs paragraph pause delta_ms=600.0 styled RMS=3019.622982232699 plain RMS=3025.854177209739
+Firuz paragraph pause delta_ms=600.0 styled RMS=2744.469711252357 plain RMS=2761.0368304102694
+Safarhuja paragraph pause delta_ms=600.0 styled RMS=2531.86080806241 plain RMS=2521.9231266414254
+PASS 14 native dictionary/style quality checks
+Built host JNI 55 translation units

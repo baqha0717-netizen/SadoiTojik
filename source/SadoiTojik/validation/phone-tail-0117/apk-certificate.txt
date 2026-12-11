@@ -1,0 +1,4 @@
+Signer #1 certificate DN: CN=AMIN JON, OU=Development, O=Sadoi Tojik, C=TJ
+Signer #1 certificate SHA-256 digest: 40c7abcb9c61551f184226f07c1af98cdc183859745ffeb40d1b392fb86f6e34
+Signer #1 certificate SHA-1 digest: ae9826831390d26786ae56c7dac7c1e9064d64af
+Signer #1 certificate MD5 digest: d53a1a46815601957bd05394f2b1878f

@@ -1,0 +1,4 @@
+Sadoi Tojik — offline Tajik text-to-speech for Android 10 and later.
+Three bundled Tajik voices, system TTS integration, pronunciation dictionary, character reading, reading presets and configurable pauses. Includes an existing Russian voice for mixed-language reading.
+No account, ads, microphone permission or internet permission. Optional local diagnostics exclude spoken text. Settings and dictionary can be exported to a user-selected file.
+App author: AMIN JON (Aminjon Rajabov). Speech engine and voice credits: RHVoice and the contributors listed in the licenses. Compatibility with a specific screen reader depends on its version and settings.

@@ -1,0 +1,306 @@
+# Полный исходный набор CLDR: путь ключа → значение; включает данные, которые могут не использоваться в приложении
+# Поля разделены TAB; редактируемые данные, не файл импорта приложения.
+main / tg / identity / language	tg
+main / tg / localeDisplayNames / territories / 001	ҷаҳонӣ
+main / tg / localeDisplayNames / territories / 002	Африқо
+main / tg / localeDisplayNames / territories / 003	Амрикои Шимолӣ
+main / tg / localeDisplayNames / territories / 005	Амрикои Ҷанубӣ
+main / tg / localeDisplayNames / territories / 009	Уқёнусия
+main / tg / localeDisplayNames / territories / 011	Африқои Ғарбӣ
+main / tg / localeDisplayNames / territories / 013	Амрикои Марказӣ
+main / tg / localeDisplayNames / territories / 014	Африқои Шимолӣ
+main / tg / localeDisplayNames / territories / 015	Африқои Шарқӣ
+main / tg / localeDisplayNames / territories / 017	Африқои Марказӣ
+main / tg / localeDisplayNames / territories / 018	Африқои Ҷанубӣ
+main / tg / localeDisplayNames / territories / 019	Амрико
+main / tg / localeDisplayNames / territories / 021	Амрикои Шимолӣ
+main / tg / localeDisplayNames / territories / 029	Кариб
+main / tg / localeDisplayNames / territories / 030	Осиёи Шарқӣ
+main / tg / localeDisplayNames / territories / 034	Осиёи Ҷанубӣ
+main / tg / localeDisplayNames / territories / 035	Осиёи Ҷанубу Шарқӣ
+main / tg / localeDisplayNames / territories / 039	Аврупои Ҷанубӣ
+main / tg / localeDisplayNames / territories / 053	Австралияву Осиё
+main / tg / localeDisplayNames / territories / 054	Меланезия
+main / tg / localeDisplayNames / territories / 057	Минтақаи Микронезия
+main / tg / localeDisplayNames / territories / 061	Полинезия
+main / tg / localeDisplayNames / territories / 142	Осиё
+main / tg / localeDisplayNames / territories / 143	Осиёи Марказӣ
+main / tg / localeDisplayNames / territories / 145	Осиёи Ғарбӣ
+main / tg / localeDisplayNames / territories / 150	Аврупо
+main / tg / localeDisplayNames / territories / 151	Аврупои Шарқӣ
+main / tg / localeDisplayNames / territories / 154	Аврупои Шимолӣ
+main / tg / localeDisplayNames / territories / 155	Аврупои Ғарбӣ
+main / tg / localeDisplayNames / territories / 202	Африқои ҷануби Саҳрои Кабир
+main / tg / localeDisplayNames / territories / 419	Амрикои Лотинӣ
+main / tg / localeDisplayNames / territories / AC	Ҷазираи Меъроҷ
+main / tg / localeDisplayNames / territories / AD	Андорра
+main / tg / localeDisplayNames / territories / AE	Аморатҳои Муттаҳидаи Араб
+main / tg / localeDisplayNames / territories / AF	Афғонистон
+main / tg / localeDisplayNames / territories / AG	Антигуа ва Барбуда
+main / tg / localeDisplayNames / territories / AI	Ангилия
+main / tg / localeDisplayNames / territories / AL	Албания
+main / tg / localeDisplayNames / territories / AM	Арманистон
+main / tg / localeDisplayNames / territories / AO	Ангола
+main / tg / localeDisplayNames / territories / AQ	Антарктида
+main / tg / localeDisplayNames / territories / AR	Аргентина
+main / tg / localeDisplayNames / territories / AS	Самоаи Амрико
+main / tg / localeDisplayNames / territories / AT	Австрия
+main / tg / localeDisplayNames / territories / AU	Австралия
+main / tg / localeDisplayNames / territories / AW	Аруба
+main / tg / localeDisplayNames / territories / AX	Ҷазираҳои Аланд
+main / tg / localeDisplayNames / territories / AZ	Озарбойҷон
+main / tg / localeDisplayNames / territories / BA	Босния ва Ҳерсеговина
+main / tg / localeDisplayNames / territories / BB	Барбадос
+main / tg / localeDisplayNames / territories / BD	Бангладеш
+main / tg / localeDisplayNames / territories / BE	Белгия
+main / tg / localeDisplayNames / territories / BF	Буркина-Фасо
+main / tg / localeDisplayNames / territories / BG	Булғория
+main / tg / localeDisplayNames / territories / BH	Баҳрайн
+main / tg / localeDisplayNames / territories / BI	Бурунди
+main / tg / localeDisplayNames / territories / BJ	Бенин
+main / tg / localeDisplayNames / territories / BL	Сент-Бартелеми
+main / tg / localeDisplayNames / territories / BM	Бермуда
+main / tg / localeDisplayNames / territories / BN	Бруней
+main / tg / localeDisplayNames / territories / BO	Боливия
+main / tg / localeDisplayNames / territories / BQ	Кариби Нидерланд
+main / tg / localeDisplayNames / territories / BR	Бразилия
+main / tg / localeDisplayNames / territories / BS	Багама
+main / tg / localeDisplayNames / territories / BT	Бутан
+main / tg / localeDisplayNames / territories / BV	Ҷазираи Буве
+main / tg / localeDisplayNames / territories / BW	Ботсвана
+main / tg / localeDisplayNames / territories / BY	Беларус
+main / tg / localeDisplayNames / territories / BZ	Белиз
+main / tg / localeDisplayNames / territories / CA	Канада
+main / tg / localeDisplayNames / territories / CC	Ҷазираҳои Кокос (Килинг)
+main / tg / localeDisplayNames / territories / CD	Конго - Киншаса
+main / tg / localeDisplayNames / territories / CF	Ҷумҳурии Африқои Марказӣ
+main / tg / localeDisplayNames / territories / CG	Конго - Браззавил
+main / tg / localeDisplayNames / territories / CG-alt-variant	Конго (Ҷумҳурии)
+main / tg / localeDisplayNames / territories / CH	Швейтсария
+main / tg / localeDisplayNames / territories / CI	Кот-д’Ивуар
+main / tg / localeDisplayNames / territories / CK	Ҷазираҳои Кук
+main / tg / localeDisplayNames / territories / CL	Чили
+main / tg / localeDisplayNames / territories / CM	Камерун
+main / tg / localeDisplayNames / territories / CN	Чин
+main / tg / localeDisplayNames / territories / CO	Колумбия
+main / tg / localeDisplayNames / territories / CP	Ҷазираи Клиппертон
+main / tg / localeDisplayNames / territories / CQ	Сарк
+main / tg / localeDisplayNames / territories / CR	Коста-Рика
+main / tg / localeDisplayNames / territories / CU	Куба
+main / tg / localeDisplayNames / territories / CV	Кабо-Верде
+main / tg / localeDisplayNames / territories / CW	Кюрасао
+main / tg / localeDisplayNames / territories / CX	Ҷазираи Мавлуд
+main / tg / localeDisplayNames / territories / CY	Кипр
+main / tg / localeDisplayNames / territories / CZ	Ҷумҳурии Чех
+main / tg / localeDisplayNames / territories / DE	Олмон
+main / tg / localeDisplayNames / territories / DG	Диего-Гарсия
+main / tg / localeDisplayNames / territories / DJ	Ҷибути
+main / tg / localeDisplayNames / territories / DK	Дания
+main / tg / localeDisplayNames / territories / DM	Доминика
+main / tg / localeDisplayNames / territories / DO	Ҷумҳурии Доминикан
+main / tg / localeDisplayNames / territories / DZ	Алҷазоир
+main / tg / localeDisplayNames / territories / EA	Сеута ва Мелиля
+main / tg / localeDisplayNames / territories / EC	Эквадор
+main / tg / localeDisplayNames / territories / EE	Эстония
+main / tg / localeDisplayNames / territories / EG	Миср
+main / tg / localeDisplayNames / territories / EH	Сахараи Ғарбӣ
+main / tg / localeDisplayNames / territories / ER	Эритрея
+main / tg / localeDisplayNames / territories / ES	Испания
+main / tg / localeDisplayNames / territories / ET	Эфиопия
+main / tg / localeDisplayNames / territories / EU	Иттиҳоди Аврупо
+main / tg / localeDisplayNames / territories / EZ	Минтақаи евро
+main / tg / localeDisplayNames / territories / FI	Финляндия
+main / tg / localeDisplayNames / territories / FJ	Фиҷи
+main / tg / localeDisplayNames / territories / FK	Ҷазираҳои Фолкленд
+main / tg / localeDisplayNames / territories / FM	Иёлоти Федеративии Микронезия
+main / tg / localeDisplayNames / territories / FO	Ҷазираҳои Фарер
+main / tg / localeDisplayNames / territories / FR	Фаронса
+main / tg / localeDisplayNames / territories / GA	Габон
+main / tg / localeDisplayNames / territories / GB	Шоҳигарии Муттаҳида
+main / tg / localeDisplayNames / territories / GD	Гренада
+main / tg / localeDisplayNames / territories / GE	Гурҷистон
+main / tg / localeDisplayNames / territories / GF	Гвианаи Фаронса
+main / tg / localeDisplayNames / territories / GG	Гернси
+main / tg / localeDisplayNames / territories / GH	Гана
+main / tg / localeDisplayNames / territories / GI	Гибралтар
+main / tg / localeDisplayNames / territories / GL	Гренландия
+main / tg / localeDisplayNames / territories / GM	Гамбия
+main / tg / localeDisplayNames / territories / GN	Гвинея
+main / tg / localeDisplayNames / territories / GP	Гваделупа
+main / tg / localeDisplayNames / territories / GQ	Гвинеяи Экваторӣ
+main / tg / localeDisplayNames / territories / GR	Юнон
+main / tg / localeDisplayNames / territories / GS	Ҷорҷияи Ҷанубӣ ва Ҷазираҳои Сандвичӣ
+main / tg / localeDisplayNames / territories / GT	Гватемала
+main / tg / localeDisplayNames / territories / GU	Гуам
+main / tg / localeDisplayNames / territories / GW	Гвинея-Бисау
+main / tg / localeDisplayNames / territories / GY	Гайана
+main / tg / localeDisplayNames / territories / HK	Ҳонконг (МММ)
+main / tg / localeDisplayNames / territories / HK-alt-short	Ҳонконг
+main / tg / localeDisplayNames / territories / HM	Ҷазираи Ҳерд ва Ҷазираҳои Макдоналд
+main / tg / localeDisplayNames / territories / HN	Ҳондурас
+main / tg / localeDisplayNames / territories / HR	Хорватия
+main / tg / localeDisplayNames / territories / HT	Ҳаити
+main / tg / localeDisplayNames / territories / HU	Маҷористон
+main / tg / localeDisplayNames / territories / IC	Ҷазираҳои Канария
+main / tg / localeDisplayNames / territories / ID	Индонезия
+main / tg / localeDisplayNames / territories / IE	Ирландия
+main / tg / localeDisplayNames / territories / IL	Исроил
+main / tg / localeDisplayNames / territories / IM	Ҷазираи Мэн
+main / tg / localeDisplayNames / territories / IN	Ҳиндустон
+main / tg / localeDisplayNames / territories / IO	Қаламрави Британия дар уқёнуси Ҳинд
+main / tg / localeDisplayNames / territories / IO-alt-chagos	Галаҷазираи Чагос
+main / tg / localeDisplayNames / territories / IQ	Ироқ
+main / tg / localeDisplayNames / territories / IR	Эрон
+main / tg / localeDisplayNames / territories / IS	Исландия
+main / tg / localeDisplayNames / territories / IT	Италия
+main / tg / localeDisplayNames / territories / JE	Ҷерси
+main / tg / localeDisplayNames / territories / JM	Ямайка
+main / tg / localeDisplayNames / territories / JO	Урдун
+main / tg / localeDisplayNames / territories / JP	Ҷопон
+main / tg / localeDisplayNames / territories / KE	Кения
+main / tg / localeDisplayNames / territories / KG	Қирғизистон
+main / tg / localeDisplayNames / territories / KH	Камбоҷа
+main / tg / localeDisplayNames / territories / KI	Кирибати
+main / tg / localeDisplayNames / territories / KM	Комор
+main / tg / localeDisplayNames / territories / KN	Сент-Китс ва Невис
+main / tg / localeDisplayNames / territories / KP	Кореяи Шимолӣ
+main / tg / localeDisplayNames / territories / KR	Кореяи Ҷанубӣ
+main / tg / localeDisplayNames / territories / KW	Қувайт
+main / tg / localeDisplayNames / territories / KY	Ҷазираҳои Кайман
+main / tg / localeDisplayNames / territories / KZ	Қазоқистон
+main / tg / localeDisplayNames / territories / LA	Лаос
+main / tg / localeDisplayNames / territories / LB	Лубнон
+main / tg / localeDisplayNames / territories / LC	Сент-Люсия
+main / tg / localeDisplayNames / territories / LI	Лихтенштейн
+main / tg / localeDisplayNames / territories / LK	Шри-Ланка
+main / tg / localeDisplayNames / territories / LR	Либерия
+main / tg / localeDisplayNames / territories / LS	Лесото
+main / tg / localeDisplayNames / territories / LT	Литва
+main / tg / localeDisplayNames / territories / LU	Люксембург
+main / tg / localeDisplayNames / territories / LV	Латвия
+main / tg / localeDisplayNames / territories / LY	Либия
+main / tg / localeDisplayNames / territories / MA	Марокаш
+main / tg / localeDisplayNames / territories / MC	Монако
+main / tg / localeDisplayNames / territories / MD	Молдова
+main / tg / localeDisplayNames / territories / ME	Черногория
+main / tg / localeDisplayNames / territories / MF	Сент-Мартен
+main / tg / localeDisplayNames / territories / MG	Мадагаскар
+main / tg / localeDisplayNames / territories / MH	Ҷазираҳои Маршалл
+main / tg / localeDisplayNames / territories / MK	Македонияи Шимолӣ
+main / tg / localeDisplayNames / territories / ML	Мали
+main / tg / localeDisplayNames / territories / MM	Мянма
+main / tg / localeDisplayNames / territories / MN	Муғулистон
+main / tg / localeDisplayNames / territories / MO	Макао (МММ)
+main / tg / localeDisplayNames / territories / MO-alt-short	Макао
+main / tg / localeDisplayNames / territories / MP	Ҷазираҳои Марианаи Шимолӣ
+main / tg / localeDisplayNames / territories / MQ	Мартиника
+main / tg / localeDisplayNames / territories / MR	Мавритания
+main / tg / localeDisplayNames / territories / MS	Монтсеррат
+main / tg / localeDisplayNames / territories / MT	Малта
+main / tg / localeDisplayNames / territories / MU	Маврикий
+main / tg / localeDisplayNames / territories / MV	Малдив
+main / tg / localeDisplayNames / territories / MW	Малави
+main / tg / localeDisplayNames / territories / MX	Мексика
+main / tg / localeDisplayNames / territories / MY	Малайзия
+main / tg / localeDisplayNames / territories / MZ	Мозамбик
+main / tg / localeDisplayNames / territories / NA	Намибия
+main / tg / localeDisplayNames / territories / NC	Каледонияи Нав
+main / tg / localeDisplayNames / territories / NE	Нигер
+main / tg / localeDisplayNames / territories / NF	Ҷазираи Норфолк
+main / tg / localeDisplayNames / territories / NG	Нигерия
+main / tg / localeDisplayNames / territories / NI	Никарагуа
+main / tg / localeDisplayNames / territories / NL	Нидерландия
+main / tg / localeDisplayNames / territories / NO	Норвегия
+main / tg / localeDisplayNames / territories / NP	Непал
+main / tg / localeDisplayNames / territories / NR	Науру
+main / tg / localeDisplayNames / territories / NU	Ниуэ
+main / tg / localeDisplayNames / territories / NZ	Зеландияи Нав
+main / tg / localeDisplayNames / territories / NZ-alt-variant	Аотеароа Зеландияи Нав
+main / tg / localeDisplayNames / territories / OM	Умон
+main / tg / localeDisplayNames / territories / PA	Панама
+main / tg / localeDisplayNames / territories / PE	Перу
+main / tg / localeDisplayNames / territories / PF	Полинезияи Фаронса
+main / tg / localeDisplayNames / territories / PG	Папуа Гвинеяи Нав
+main / tg / localeDisplayNames / territories / PH	Филиппин
+main / tg / localeDisplayNames / territories / PK	Покистон
+main / tg / localeDisplayNames / territories / PL	Лаҳистон
+main / tg / localeDisplayNames / territories / PM	Сент-Пер ва Микелон
+main / tg / localeDisplayNames / territories / PN	Ҷазираҳои Питкэрн
+main / tg / localeDisplayNames / territories / PR	Пуэрто-Рико
+main / tg / localeDisplayNames / territories / PS	Қаламравҳои Фаластинӣ
+main / tg / localeDisplayNames / territories / PS-alt-short	Фаластин
+main / tg / localeDisplayNames / territories / PT	Португалия
+main / tg / localeDisplayNames / territories / PW	Палау
+main / tg / localeDisplayNames / territories / PY	Парагвай
+main / tg / localeDisplayNames / territories / QA	Қатар
+main / tg / localeDisplayNames / territories / QO	Уқёнуси Дур
+main / tg / localeDisplayNames / territories / RE	Реюнион
+main / tg / localeDisplayNames / territories / RO	Руминия
+main / tg / localeDisplayNames / territories / RS	Сербия
+main / tg / localeDisplayNames / territories / RU	Русия
+main / tg / localeDisplayNames / territories / RW	Руанда
+main / tg / localeDisplayNames / territories / SA	Арабистони Саудӣ
+main / tg / localeDisplayNames / territories / SB	Ҷазираҳои Соломон
+main / tg / localeDisplayNames / territories / SC	Сейшел
+main / tg / localeDisplayNames / territories / SD	Судон
+main / tg / localeDisplayNames / territories / SE	Шветсия
+main / tg / localeDisplayNames / territories / SG	Сингапур
+main / tg / localeDisplayNames / territories / SH	Ҷазираи Муқаддас Елена
+main / tg / localeDisplayNames / territories / SI	Словения
+main / tg / localeDisplayNames / territories / SJ	Шпитсберген ва Ян Майен
+main / tg / localeDisplayNames / territories / SK	Словакия
+main / tg / localeDisplayNames / territories / SL	Серра-Леоне
+main / tg / localeDisplayNames / territories / SM	Сан-Марино
+main / tg / localeDisplayNames / territories / SN	Сенегал
+main / tg / localeDisplayNames / territories / SO	Сомалӣ
+main / tg / localeDisplayNames / territories / SR	Суринам
+main / tg / localeDisplayNames / territories / SS	Судони Ҷанубӣ
+main / tg / localeDisplayNames / territories / ST	Сан-Томе ва Принсипи
+main / tg / localeDisplayNames / territories / SV	Эл-Салвадор
+main / tg / localeDisplayNames / territories / SX	Синт-Мартен
+main / tg / localeDisplayNames / territories / SY	Сурия
+main / tg / localeDisplayNames / territories / SZ	Эсватини
+main / tg / localeDisplayNames / territories / TA	Тристан-да-Куня
+main / tg / localeDisplayNames / territories / TC	Ҷазираҳои Теркс ва Кайкос
+main / tg / localeDisplayNames / territories / TD	Чад
+main / tg / localeDisplayNames / territories / TF	Минтақаҳои Ҷанубии Фаронса
+main / tg / localeDisplayNames / territories / TG	Того
+main / tg / localeDisplayNames / territories / TH	Таиланд
+main / tg / localeDisplayNames / territories / TJ	Тоҷикистон
+main / tg / localeDisplayNames / territories / TK	Токелау
+main / tg / localeDisplayNames / territories / TL	Тимори Шарқӣ
+main / tg / localeDisplayNames / territories / TL-alt-variant	Тимори Шарқӣ
+main / tg / localeDisplayNames / territories / TM	Туркманистон
+main / tg / localeDisplayNames / territories / TN	Тунис
+main / tg / localeDisplayNames / territories / TO	Тонга
+main / tg / localeDisplayNames / territories / TR	Туркия
+main / tg / localeDisplayNames / territories / TT	Тринидад ва Тобаго
+main / tg / localeDisplayNames / territories / TV	Тувалу
+main / tg / localeDisplayNames / territories / TW	Тайван
+main / tg / localeDisplayNames / territories / TZ	Танзания
+main / tg / localeDisplayNames / territories / UA	Украина
+main / tg / localeDisplayNames / territories / UG	Уганда
+main / tg / localeDisplayNames / territories / UM	Ҷазираҳои Хурди Дурдасти ИМА
+main / tg / localeDisplayNames / territories / UN	Созмони Милали Муттаҳид
+main / tg / localeDisplayNames / territories / US	Иёлоти Муттаҳида
+main / tg / localeDisplayNames / territories / US-alt-short	ИМА
+main / tg / localeDisplayNames / territories / UY	Уругвай
+main / tg / localeDisplayNames / territories / UZ	Ӯзбекистон
+main / tg / localeDisplayNames / territories / VA	Ватикан
+main / tg / localeDisplayNames / territories / VC	Сент-Винсент ва Гренадинҳо
+main / tg / localeDisplayNames / territories / VE	Венесуэла
+main / tg / localeDisplayNames / territories / VG	Ҷазираҳои Виргини Британия
+main / tg / localeDisplayNames / territories / VI	Ҷазираҳои Виргини ИМА
+main / tg / localeDisplayNames / territories / VN	Ветнам
+main / tg / localeDisplayNames / territories / VU	Вануату
+main / tg / localeDisplayNames / territories / WF	Уоллис ва Футуна
+main / tg / localeDisplayNames / territories / WS	Самоа
+main / tg / localeDisplayNames / territories / XA	Псевдо-аксентҳо
+main / tg / localeDisplayNames / territories / XB	Псевдо-бидӣ
+main / tg / localeDisplayNames / territories / XK	Косово
+main / tg / localeDisplayNames / territories / YE	Яман
+main / tg / localeDisplayNames / territories / YT	Майотта
+main / tg / localeDisplayNames / territories / ZA	Африқои Ҷанубӣ
+main / tg / localeDisplayNames / territories / ZM	Замбия
+main / tg / localeDisplayNames / territories / ZW	Зимбабве
+main / tg / localeDisplayNames / territories / ZZ	Минтақаи номаълум

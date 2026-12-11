@@ -1,0 +1,2 @@
+PASS 52 release 070 codec/cancellation/pause/PCM checks
+PASS 19 backup/restore/undo/privacy checks (host preference stand-in)

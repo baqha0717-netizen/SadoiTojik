@@ -1,0 +1,27 @@
+{
+  "before_certificate_sha256": "40c7abcb9c61551f184226f07c1af98cdc183859745ffeb40d1b392fb86f6e34",
+  "after_certificate_sha256": "40c7abcb9c61551f184226f07c1af98cdc183859745ffeb40d1b392fb86f6e34",
+  "package": "tj.aminjon.sadoi",
+  "version_name": "0.11.8",
+  "version_code": 36,
+  "min_sdk": 29,
+  "target_sdk": 35,
+  "unchanged_assets_and_native_libraries": 109,
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "apk_sha256": "306229e1ce56aca4a3ee09e26aa1588b2953c9f113ee53970f38b0831f9c5ef9",
+  "apk_bytes": 22429181,
+  "physical_android17_test": false,
+  "smartvoice_integration_test": false,
+  "automatic_checks": {
+    "service_host_fake_audio": 1252,
+    "diagnostics_and_language_text": 307,
+    "time_decimals": 60,
+    "phone_groups": 20092
+  },
+  "regression_detected_in_original_0117": true
+}
