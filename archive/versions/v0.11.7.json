@@ -1,0 +1,120 @@
+{
+  "version": "0.11.7",
+  "tag": "v0.11.7",
+  "notes": "Сохранённая сборка Number Groups и соответствующие исходники.",
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SadoiTojik-0.11.7-Number-Groups.apk",
+      "kind": "apk",
+      "size": 22429181,
+      "sha256": "92ae033b844da306fbbe704945ad64ad1199cd16e4d669077422ea80af762b7e",
+      "parts": [
+        {
+          "path": "archive/parts/9f/9fdd43dcf66f911526880e27d09ca82667a62cf40246861c2d054d52bceb700f.part",
+          "size": 3145728,
+          "sha256": "9fdd43dcf66f911526880e27d09ca82667a62cf40246861c2d054d52bceb700f"
+        },
+        {
+          "path": "archive/parts/48/48e001aab573fed3d8c862383da5d4f64c4065546f215edfb1def8f39e881984.part",
+          "size": 3145728,
+          "sha256": "48e001aab573fed3d8c862383da5d4f64c4065546f215edfb1def8f39e881984"
+        },
+        {
+          "path": "archive/parts/17/17cb026d121bc070dbe379283b241b8a29f23c2b554f4b1d7683195b021928be.part",
+          "size": 3145728,
+          "sha256": "17cb026d121bc070dbe379283b241b8a29f23c2b554f4b1d7683195b021928be"
+        },
+        {
+          "path": "archive/parts/c2/c242c4ffc54c9f87ef2a2503fb13652321b9f5a6c0085c3df692178ba580a044.part",
+          "size": 3145728,
+          "sha256": "c242c4ffc54c9f87ef2a2503fb13652321b9f5a6c0085c3df692178ba580a044"
+        },
+        {
+          "path": "archive/parts/29/29380ec84720924c93eb835612a616aee8b97aedd6806064d917abe3c4475d08.part",
+          "size": 3145728,
+          "sha256": "29380ec84720924c93eb835612a616aee8b97aedd6806064d917abe3c4475d08"
+        },
+        {
+          "path": "archive/parts/69/69124df2adc69ddf60948847f22d612053d546d2b516d82ae3196bf03520119f.part",
+          "size": 3145728,
+          "sha256": "69124df2adc69ddf60948847f22d612053d546d2b516d82ae3196bf03520119f"
+        },
+        {
+          "path": "archive/parts/b3/b39cdd2e87731d6b5245cee7213ab296506a67ae9a664931dba99f37d42702d3.part",
+          "size": 3145728,
+          "sha256": "b39cdd2e87731d6b5245cee7213ab296506a67ae9a664931dba99f37d42702d3"
+        },
+        {
+          "path": "archive/parts/4a/4afad52050f7f4643e4b0253e4c2591d22adf533c38528cb7a7e601e2e96b63d.part",
+          "size": 409085,
+          "sha256": "4afad52050f7f4643e4b0253e4c2591d22adf533c38528cb7a7e601e2e96b63d"
+        }
+      ],
+      "android_manifest": {
+        "versionCode": 35,
+        "versionName": "0.11.7",
+        "package": "tj.aminjon.sadoi"
+      }
+    },
+    {
+      "name": "SadoiTojik-0.11.7-Source.zip",
+      "kind": "source",
+      "size": 30532281,
+      "sha256": "4589ae22bc70a4da30b256f7ff3a50462f7d42a9d7d1330ab73894c6ef110001",
+      "parts": [
+        {
+          "path": "archive/parts/dc/dc8fcecd4bdd54b70f6fb04edc4874eeb27cdc5acdcb842df2281793b418f28b.part",
+          "size": 3145728,
+          "sha256": "dc8fcecd4bdd54b70f6fb04edc4874eeb27cdc5acdcb842df2281793b418f28b"
+        },
+        {
+          "path": "archive/parts/b6/b64b50d521c2e5f791f987c81bc50dcc5226bfd541e6c5fd731e92de703af2a1.part",
+          "size": 3145728,
+          "sha256": "b64b50d521c2e5f791f987c81bc50dcc5226bfd541e6c5fd731e92de703af2a1"
+        },
+        {
+          "path": "archive/parts/5c/5c212e6833e195d481fa7e2c683796c686f79ca6caa908434b5ff43f8af82ae1.part",
+          "size": 3145728,
+          "sha256": "5c212e6833e195d481fa7e2c683796c686f79ca6caa908434b5ff43f8af82ae1"
+        },
+        {
+          "path": "archive/parts/db/db1e0ff7c95c2c58cf771eeb0bbb3d3add3ad1b8e1f571edb194e20eca461fd3.part",
+          "size": 3145728,
+          "sha256": "db1e0ff7c95c2c58cf771eeb0bbb3d3add3ad1b8e1f571edb194e20eca461fd3"
+        },
+        {
+          "path": "archive/parts/f2/f26ccfb8a85efb58d2a36f99b55b7601b3a691bc5e07c1adc4e88d9360e59c6e.part",
+          "size": 3145728,
+          "sha256": "f26ccfb8a85efb58d2a36f99b55b7601b3a691bc5e07c1adc4e88d9360e59c6e"
+        },
+        {
+          "path": "archive/parts/80/80e7e68421b8dc9d570c1264a741ed9787735ca7e9d9862831c660b426604a7f.part",
+          "size": 3145728,
+          "sha256": "80e7e68421b8dc9d570c1264a741ed9787735ca7e9d9862831c660b426604a7f"
+        },
+        {
+          "path": "archive/parts/13/1380dc313a016a4dfbadda0ae8c3f8be2baab53f9adc9a8b702757a9896f14ea.part",
+          "size": 3145728,
+          "sha256": "1380dc313a016a4dfbadda0ae8c3f8be2baab53f9adc9a8b702757a9896f14ea"
+        },
+        {
+          "path": "archive/parts/87/873a9a866ed04257b307506f58ea339a918bdc8caa4cc1a90d82960dbfaa5207.part",
+          "size": 3145728,
+          "sha256": "873a9a866ed04257b307506f58ea339a918bdc8caa4cc1a90d82960dbfaa5207"
+        },
+        {
+          "path": "archive/parts/50/5019acf28e39546edfbc2438ffa6edf18aa24fbffa05bc376b65259f707ce05c.part",
+          "size": 3145728,
+          "sha256": "5019acf28e39546edfbc2438ffa6edf18aa24fbffa05bc376b65259f707ce05c"
+        },
+        {
+          "path": "archive/parts/0a/0aab36b92dc6a2e056a3687eac6e6cfc416389dd6937853ab33abacf5cabfeac.part",
+          "size": 2220729,
+          "sha256": "0aab36b92dc6a2e056a3687eac6e6cfc416389dd6937853ab33abacf5cabfeac"
+        }
+      ],
+      "source_version": "0.11.7"
+    }
+  ]
+}
