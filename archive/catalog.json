@@ -4,5 +4,990 @@
   "repository": "baqha0717-netizen/SadoiTojik",
   "inventory_date": "2026-12-11",
   "coverage": "Сохранённые версии; непрерывная история от первой версии пока не восстановлена.",
-  "versions": []
+  "versions": [
+    {
+      "version": "0.8.0",
+      "tag": "v0.8.0",
+      "notes": "Сохранённая платная редакция. Отдельный идентификатор приложения tj.aminjon.sadoi.paid.",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "SadoiTojik-0.8.0-Paid-Android10plus.apk",
+          "kind": "apk",
+          "size": 26565261,
+          "sha256": "7e8816e38d21b3ddc4669a516710c33dff17cbbd710c6c0f1434e198e8a33ffe",
+          "parts": [
+            {
+              "path": "archive/parts/25/25d1bc272a1bf8790128e933808bbc628f041079fe6ddce0fedb0c9e7f323bba.part",
+              "size": 3145728,
+              "sha256": "25d1bc272a1bf8790128e933808bbc628f041079fe6ddce0fedb0c9e7f323bba"
+            },
+            {
+              "path": "archive/parts/4b/4b2467a795e33a8c288a1bcb54c7c8ecab367dcdb9f0974c8cffd49145bcc90a.part",
+              "size": 3145728,
+              "sha256": "4b2467a795e33a8c288a1bcb54c7c8ecab367dcdb9f0974c8cffd49145bcc90a"
+            },
+            {
+              "path": "archive/parts/5a/5a20e9e4d575e2189d580c4aecee54a3e651730a4beb94d556f80cf3880c36b3.part",
+              "size": 3145728,
+              "sha256": "5a20e9e4d575e2189d580c4aecee54a3e651730a4beb94d556f80cf3880c36b3"
+            },
+            {
+              "path": "archive/parts/e9/e9eafe98463be3f4bc15b16e70411b67497662423c1d7670240f6a724069a3f4.part",
+              "size": 3145728,
+              "sha256": "e9eafe98463be3f4bc15b16e70411b67497662423c1d7670240f6a724069a3f4"
+            },
+            {
+              "path": "archive/parts/20/206ebd67563eea5f3959d16f912d1720bad7310927455b11e056ecb8dc7841ce.part",
+              "size": 3145728,
+              "sha256": "206ebd67563eea5f3959d16f912d1720bad7310927455b11e056ecb8dc7841ce"
+            },
+            {
+              "path": "archive/parts/bc/bc3b1e4b884320c6c35f42405f3f47dd2ac7e2f359bcf739cf3454a9eadcdb8f.part",
+              "size": 3145728,
+              "sha256": "bc3b1e4b884320c6c35f42405f3f47dd2ac7e2f359bcf739cf3454a9eadcdb8f"
+            },
+            {
+              "path": "archive/parts/4c/4c8f09edc877876ca7809a598ce9f5cd61224cea5b4361569bb66c19e214d737.part",
+              "size": 3145728,
+              "sha256": "4c8f09edc877876ca7809a598ce9f5cd61224cea5b4361569bb66c19e214d737"
+            },
+            {
+              "path": "archive/parts/0c/0c11656160b7af55df0412cf74be63ce5e5e63e8a9a9d706e36942099fe062b0.part",
+              "size": 3145728,
+              "sha256": "0c11656160b7af55df0412cf74be63ce5e5e63e8a9a9d706e36942099fe062b0"
+            },
+            {
+              "path": "archive/parts/bb/bb9ee7bb6b7c0b79644b408361966eea173f344030b0feb84f7171bd7ae49321.part",
+              "size": 1399437,
+              "sha256": "bb9ee7bb6b7c0b79644b408361966eea173f344030b0feb84f7171bd7ae49321"
+            }
+          ],
+          "android_manifest": {
+            "versionCode": 1,
+            "versionName": "0.8.0",
+            "package": "tj.aminjon.sadoi.paid"
+          }
+        },
+        {
+          "name": "SadoiTojik-0.8.0-Paid-Source.zip",
+          "kind": "source",
+          "size": 32982818,
+          "sha256": "7b01c1623f96bb5f38ae702d4fe575d19aa7e071e7b41f22f64999efeb14c513",
+          "parts": [
+            {
+              "path": "archive/parts/06/06c12d9fd4778da80e7f495e0fcd7cb9ad03d5375d5f7ef7fb9ebd663eb841dd.part",
+              "size": 3145728,
+              "sha256": "06c12d9fd4778da80e7f495e0fcd7cb9ad03d5375d5f7ef7fb9ebd663eb841dd"
+            },
+            {
+              "path": "archive/parts/aa/aa784151b89ed2f38b3710c68ac94606d28c3cb8f6af9a94ed60425fceddebe9.part",
+              "size": 3145728,
+              "sha256": "aa784151b89ed2f38b3710c68ac94606d28c3cb8f6af9a94ed60425fceddebe9"
+            },
+            {
+              "path": "archive/parts/90/909e1736240a75953f33e3432303046e736eab9306be977fbe1754d6f1891ac9.part",
+              "size": 3145728,
+              "sha256": "909e1736240a75953f33e3432303046e736eab9306be977fbe1754d6f1891ac9"
+            },
+            {
+              "path": "archive/parts/68/689841c7ba7d8ba72478d51a184ff051bf5a52b559d7ae41f3afcb0028539333.part",
+              "size": 3145728,
+              "sha256": "689841c7ba7d8ba72478d51a184ff051bf5a52b559d7ae41f3afcb0028539333"
+            },
+            {
+              "path": "archive/parts/cf/cfa192ffc3d0844c61924b578df786978128615966fd9c2b7f127322f0db727a.part",
+              "size": 3145728,
+              "sha256": "cfa192ffc3d0844c61924b578df786978128615966fd9c2b7f127322f0db727a"
+            },
+            {
+              "path": "archive/parts/5b/5bdd0362fbfa669f9d790f6cb36510b02aa4f5c42d5c706ef259feb94f032523.part",
+              "size": 3145728,
+              "sha256": "5bdd0362fbfa669f9d790f6cb36510b02aa4f5c42d5c706ef259feb94f032523"
+            },
+            {
+              "path": "archive/parts/f1/f132f5f932d66c60c0757290ca8e18723e744edf0f8b788ace16dad67bc97e88.part",
+              "size": 3145728,
+              "sha256": "f132f5f932d66c60c0757290ca8e18723e744edf0f8b788ace16dad67bc97e88"
+            },
+            {
+              "path": "archive/parts/27/2740050b4d3aa6a400c7ecb53026536d7dd96cd1377c51024cd00d7a9735ffb7.part",
+              "size": 3145728,
+              "sha256": "2740050b4d3aa6a400c7ecb53026536d7dd96cd1377c51024cd00d7a9735ffb7"
+            },
+            {
+              "path": "archive/parts/dd/ddcf17dada51f9f1af90e913d02fc5efbb4bb1a2618fdf26b0593c599f6f293e.part",
+              "size": 3145728,
+              "sha256": "ddcf17dada51f9f1af90e913d02fc5efbb4bb1a2618fdf26b0593c599f6f293e"
+            },
+            {
+              "path": "archive/parts/af/af8e8818c5e36a7ffd7e0f47b7165df84ce9266eeb3404a5bb285c5a23d0af66.part",
+              "size": 3145728,
+              "sha256": "af8e8818c5e36a7ffd7e0f47b7165df84ce9266eeb3404a5bb285c5a23d0af66"
+            },
+            {
+              "path": "archive/parts/81/81fe617693f02bd910b8d4801f2183b8d13f5f768ab4e8b2a5bee775c4d4af15.part",
+              "size": 1525538,
+              "sha256": "81fe617693f02bd910b8d4801f2183b8d13f5f768ab4e8b2a5bee775c4d4af15"
+            }
+          ],
+          "source_version": "0.8.0"
+        }
+      ],
+      "archive_commit": "81bc82c4dfae0ac36217c3aa861ac3c23a31f8db"
+    },
+    {
+      "version": "0.9.3",
+      "tag": "v0.9.3",
+      "notes": "Сохранились исходники. Оригинальный установочный APK этой версии пока не найден.",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "SadoiTojik-0.9.3-Source.zip",
+          "kind": "source",
+          "size": 30312706,
+          "sha256": "6c7dff4dc0fe727e6baca3f4ab31589c5a685480e842712a0d37a10d48b74802",
+          "parts": [
+            {
+              "path": "archive/parts/c6/c6a035b70b43ade425a284db64b5ec38691be0cd869de447ebaa50a6df558150.part",
+              "size": 3145728,
+              "sha256": "c6a035b70b43ade425a284db64b5ec38691be0cd869de447ebaa50a6df558150"
+            },
+            {
+              "path": "archive/parts/40/40b483780800531341bee170bfe22c76d3243e2ae640406815f39635a6e03548.part",
+              "size": 3145728,
+              "sha256": "40b483780800531341bee170bfe22c76d3243e2ae640406815f39635a6e03548"
+            },
+            {
+              "path": "archive/parts/ac/ac21e7b3201022c6a24568889ccc805f4ef4c6de4197fd605fadaf150023e615.part",
+              "size": 3145728,
+              "sha256": "ac21e7b3201022c6a24568889ccc805f4ef4c6de4197fd605fadaf150023e615"
+            },
+            {
+              "path": "archive/parts/03/0369773d684dea021c99877cc65d3c20d4bd5bfbdb3e88c32dc00ae0005eddc3.part",
+              "size": 3145728,
+              "sha256": "0369773d684dea021c99877cc65d3c20d4bd5bfbdb3e88c32dc00ae0005eddc3"
+            },
+            {
+              "path": "archive/parts/bf/bf44ae122b870328aa8b4abffed208cc4227a0d194ffba5fa50973e6855205e8.part",
+              "size": 3145728,
+              "sha256": "bf44ae122b870328aa8b4abffed208cc4227a0d194ffba5fa50973e6855205e8"
+            },
+            {
+              "path": "archive/parts/f9/f96c8adf0e057cc2e64a279abcd04f330534feae3b591951f06a81d6852e769f.part",
+              "size": 3145728,
+              "sha256": "f96c8adf0e057cc2e64a279abcd04f330534feae3b591951f06a81d6852e769f"
+            },
+            {
+              "path": "archive/parts/7b/7b3366c44162943c92a1ce13f52c31036e7240ad102cf841f1b389ab35a61841.part",
+              "size": 3145728,
+              "sha256": "7b3366c44162943c92a1ce13f52c31036e7240ad102cf841f1b389ab35a61841"
+            },
+            {
+              "path": "archive/parts/80/807ac82909a9991388b102bc5d4f6d4ded21b72f3dd5a31c5e3a7f95faa2a48a.part",
+              "size": 3145728,
+              "sha256": "807ac82909a9991388b102bc5d4f6d4ded21b72f3dd5a31c5e3a7f95faa2a48a"
+            },
+            {
+              "path": "archive/parts/82/82a3cc7d0043495e27c0028d5b1b87b88039d59a7e2d8b2b8078aef650431b1d.part",
+              "size": 3145728,
+              "sha256": "82a3cc7d0043495e27c0028d5b1b87b88039d59a7e2d8b2b8078aef650431b1d"
+            },
+            {
+              "path": "archive/parts/48/48968f9026241d0fd6da6efe695d7b01e3b1b79806320b43ac9b89118d72fd30.part",
+              "size": 2001154,
+              "sha256": "48968f9026241d0fd6da6efe695d7b01e3b1b79806320b43ac9b89118d72fd30"
+            }
+          ],
+          "source_version": "0.9.3"
+        }
+      ],
+      "archive_commit": "db7dcdf3158b63d9e78e53db246370d3ffe7d2c3"
+    },
+    {
+      "version": "0.11.2",
+      "tag": "v0.11.2",
+      "notes": "Сохранилась неподписанная сборка. Это архив для разработчика, а не готовый подписанный установщик.",
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "SadoiTojik-0.11.2-UNSIGNED.apk",
+          "kind": "apk",
+          "size": 22395940,
+          "sha256": "59709f2be9bba784053a04c7519809673abe75f824ee6ff62e3dc94d2323293f",
+          "parts": [
+            {
+              "path": "archive/parts/e8/e85eca5af96bd4ac726271230c864b67f20c9a7e23feff2bcffc0619d8b948e3.part",
+              "size": 3145728,
+              "sha256": "e85eca5af96bd4ac726271230c864b67f20c9a7e23feff2bcffc0619d8b948e3"
+            },
+            {
+              "path": "archive/parts/1b/1b35672fe228af5a0ffff4af09c1ca7886c25ff56696c76136c0dd47f49ba564.part",
+              "size": 3145728,
+              "sha256": "1b35672fe228af5a0ffff4af09c1ca7886c25ff56696c76136c0dd47f49ba564"
+            },
+            {
+              "path": "archive/parts/7c/7c9d4b2c264c942dddefedc9325b044309503619ff41c3ca052d06a681ae0c9b.part",
+              "size": 3145728,
+              "sha256": "7c9d4b2c264c942dddefedc9325b044309503619ff41c3ca052d06a681ae0c9b"
+            },
+            {
+              "path": "archive/parts/6c/6c15deb418367c17bcc2f0b63bea628e84b673ccfdc714486a7948f7393c0fd6.part",
+              "size": 3145728,
+              "sha256": "6c15deb418367c17bcc2f0b63bea628e84b673ccfdc714486a7948f7393c0fd6"
+            },
+            {
+              "path": "archive/parts/86/862add8268d99f647b82de519d0de7789ffcc0219d9a545d19539fa2995357b6.part",
+              "size": 3145728,
+              "sha256": "862add8268d99f647b82de519d0de7789ffcc0219d9a545d19539fa2995357b6"
+            },
+            {
+              "path": "archive/parts/16/165f56bbb257975c381cc759856a30c49108f4412615f9e7a931dff246eb6b03.part",
+              "size": 3145728,
+              "sha256": "165f56bbb257975c381cc759856a30c49108f4412615f9e7a931dff246eb6b03"
+            },
+            {
+              "path": "archive/parts/78/782f57c98ab6b1d8c07f7309584d48881c76986c57521600a545078bd043d9cf.part",
+              "size": 3145728,
+              "sha256": "782f57c98ab6b1d8c07f7309584d48881c76986c57521600a545078bd043d9cf"
+            },
+            {
+              "path": "archive/parts/9b/9bac043277d6b36b43075587c9786d72a810344a105613f5cf2a8e69d8308a4c.part",
+              "size": 375844,
+              "sha256": "9bac043277d6b36b43075587c9786d72a810344a105613f5cf2a8e69d8308a4c"
+            }
+          ],
+          "android_manifest": {
+            "versionCode": 30,
+            "versionName": "0.11.2",
+            "package": "tj.aminjon.sadoi"
+          }
+        }
+      ],
+      "archive_commit": "f078394b99522be320e91c16d63ed9ce4afdc720"
+    },
+    {
+      "version": "0.11.4-mms-test2",
+      "tag": "v0.11.4-mms-test2",
+      "notes": "Экспериментальная MMS-сборка для arm64. Отдельная тестовая ветка, не стабильная версия 0.11.4.",
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "SadoiTojik-0.11.4-MMS-Test2-arm64.apk",
+          "kind": "apk",
+          "size": 141168591,
+          "sha256": "8205ead357cb3b003ac83b6a00bad72d7529cdfe5cd92bb03687dbec72625917",
+          "parts": [
+            {
+              "path": "archive/parts/9a/9a373b3aaf80b41a0b305f8c1090d43a48b349ca34aacfc59177245c0142f6a7.part",
+              "size": 3145728,
+              "sha256": "9a373b3aaf80b41a0b305f8c1090d43a48b349ca34aacfc59177245c0142f6a7"
+            },
+            {
+              "path": "archive/parts/95/95bf3e47b4a06cbf1e1a06f3d116e3db7530cd9cd2eb2cb64428ad27f278dded.part",
+              "size": 3145728,
+              "sha256": "95bf3e47b4a06cbf1e1a06f3d116e3db7530cd9cd2eb2cb64428ad27f278dded"
+            },
+            {
+              "path": "archive/parts/47/47aa029f54126bbea512ebf38c39961ac72dd235a074f8ea2a7d6d4d02cad629.part",
+              "size": 3145728,
+              "sha256": "47aa029f54126bbea512ebf38c39961ac72dd235a074f8ea2a7d6d4d02cad629"
+            },
+            {
+              "path": "archive/parts/29/294f9475d96604eaee98e296e69c5daa5391bc00dd4c29fcadab65e073ef954f.part",
+              "size": 3145728,
+              "sha256": "294f9475d96604eaee98e296e69c5daa5391bc00dd4c29fcadab65e073ef954f"
+            },
+            {
+              "path": "archive/parts/7e/7e0af8a539ccdb4ab8c4b302f2baaf896e7c15f0d552e096c45492f2f6aed04a.part",
+              "size": 3145728,
+              "sha256": "7e0af8a539ccdb4ab8c4b302f2baaf896e7c15f0d552e096c45492f2f6aed04a"
+            },
+            {
+              "path": "archive/parts/83/83a55e1793ca35b805b6672e1e6ca3383271a6f305e640dff2393bcce84db08f.part",
+              "size": 3145728,
+              "sha256": "83a55e1793ca35b805b6672e1e6ca3383271a6f305e640dff2393bcce84db08f"
+            },
+            {
+              "path": "archive/parts/94/94a6e20d28365fed06d7a8c0ac003fe89715ab189568917e33134ea425fce738.part",
+              "size": 3145728,
+              "sha256": "94a6e20d28365fed06d7a8c0ac003fe89715ab189568917e33134ea425fce738"
+            },
+            {
+              "path": "archive/parts/6c/6c817c29654e704b0e6337678b7566c1acc18a027769dab561fa5c7a8324ad56.part",
+              "size": 3145728,
+              "sha256": "6c817c29654e704b0e6337678b7566c1acc18a027769dab561fa5c7a8324ad56"
+            },
+            {
+              "path": "archive/parts/37/379b3c5a07fe67adb5e4f1cc23e3f69f2aa2a65516fa5bea958d4b9f56d52019.part",
+              "size": 3145728,
+              "sha256": "379b3c5a07fe67adb5e4f1cc23e3f69f2aa2a65516fa5bea958d4b9f56d52019"
+            },
+            {
+              "path": "archive/parts/d2/d2fa72fee98e9b08bbec172efd458631702d3397d95f91151fb67871b04e0e58.part",
+              "size": 3145728,
+              "sha256": "d2fa72fee98e9b08bbec172efd458631702d3397d95f91151fb67871b04e0e58"
+            },
+            {
+              "path": "archive/parts/d5/d51a3e7374a44a7b4449e638f09072af42504d079c4b5e823867dde4c4668549.part",
+              "size": 3145728,
+              "sha256": "d51a3e7374a44a7b4449e638f09072af42504d079c4b5e823867dde4c4668549"
+            },
+            {
+              "path": "archive/parts/3c/3c7f40443db031d3e54bf80757f8c7b4eee8a340e8089771b070024b28e38d10.part",
+              "size": 3145728,
+              "sha256": "3c7f40443db031d3e54bf80757f8c7b4eee8a340e8089771b070024b28e38d10"
+            },
+            {
+              "path": "archive/parts/37/376ccfba59321dc1c5e3433939b28442440e8543b2a501f95b3b76f8878add0a.part",
+              "size": 3145728,
+              "sha256": "376ccfba59321dc1c5e3433939b28442440e8543b2a501f95b3b76f8878add0a"
+            },
+            {
+              "path": "archive/parts/01/013fcf0366b40d0725163dea42c00e8a8fea5863b0090448d3e13f83d1e45b23.part",
+              "size": 3145728,
+              "sha256": "013fcf0366b40d0725163dea42c00e8a8fea5863b0090448d3e13f83d1e45b23"
+            },
+            {
+              "path": "archive/parts/2e/2ebc44180ac437d128fe6ccbc50b8188357262385eab9449c503fc24217cfc61.part",
+              "size": 3145728,
+              "sha256": "2ebc44180ac437d128fe6ccbc50b8188357262385eab9449c503fc24217cfc61"
+            },
+            {
+              "path": "archive/parts/8e/8ea6986f8ef6c1676ef77dc0b4c81714ffcfaf23549e392692a7ce136e60a11b.part",
+              "size": 3145728,
+              "sha256": "8ea6986f8ef6c1676ef77dc0b4c81714ffcfaf23549e392692a7ce136e60a11b"
+            },
+            {
+              "path": "archive/parts/0c/0cb7990bd32127002ee5d8a7d366dd49c54cb5c3134a0b8dae5b11fd5a729f17.part",
+              "size": 3145728,
+              "sha256": "0cb7990bd32127002ee5d8a7d366dd49c54cb5c3134a0b8dae5b11fd5a729f17"
+            },
+            {
+              "path": "archive/parts/32/32b151305eef548f4aae7ce539aa8c0690c009e6c185fdf461c0a58247d836f8.part",
+              "size": 3145728,
+              "sha256": "32b151305eef548f4aae7ce539aa8c0690c009e6c185fdf461c0a58247d836f8"
+            },
+            {
+              "path": "archive/parts/8a/8abdc8f18f299fbc0360d0ca79d2b7b3aff2e9a7afbadaf325a9fbda9fa35716.part",
+              "size": 3145728,
+              "sha256": "8abdc8f18f299fbc0360d0ca79d2b7b3aff2e9a7afbadaf325a9fbda9fa35716"
+            },
+            {
+              "path": "archive/parts/ac/aca058a85a826ff68e017a7df7a18b76743f85562f3617dcd9cbcc6f81a140ae.part",
+              "size": 3145728,
+              "sha256": "aca058a85a826ff68e017a7df7a18b76743f85562f3617dcd9cbcc6f81a140ae"
+            },
+            {
+              "path": "archive/parts/8f/8fa86bfee03fd531e5b79bd64fbc9209a648b3f7678191454c7bced69a4dd1a5.part",
+              "size": 3145728,
+              "sha256": "8fa86bfee03fd531e5b79bd64fbc9209a648b3f7678191454c7bced69a4dd1a5"
+            },
+            {
+              "path": "archive/parts/44/4401bc51bd6c0062aee8c1f6df0a3514a0a0e54ca30a64f4665d2b8b48c6e5ba.part",
+              "size": 3145728,
+              "sha256": "4401bc51bd6c0062aee8c1f6df0a3514a0a0e54ca30a64f4665d2b8b48c6e5ba"
+            },
+            {
+              "path": "archive/parts/a7/a7d9066b36cca0646b2696ab29fce687f11a79da78ea143c8f3fb753ecf186ae.part",
+              "size": 3145728,
+              "sha256": "a7d9066b36cca0646b2696ab29fce687f11a79da78ea143c8f3fb753ecf186ae"
+            },
+            {
+              "path": "archive/parts/10/10be27377cafa42bff4812a24cf713470ca679a6564d55b4c8869ec647ace77c.part",
+              "size": 3145728,
+              "sha256": "10be27377cafa42bff4812a24cf713470ca679a6564d55b4c8869ec647ace77c"
+            },
+            {
+              "path": "archive/parts/bd/bd0e3be03a7f1dececa560bf3557acd738b40289c467c4c2c610e30ab0643da5.part",
+              "size": 3145728,
+              "sha256": "bd0e3be03a7f1dececa560bf3557acd738b40289c467c4c2c610e30ab0643da5"
+            },
+            {
+              "path": "archive/parts/72/725948ef60d74058bb4de88b72e6d3758cd7b054e963342ffba423314794159d.part",
+              "size": 3145728,
+              "sha256": "725948ef60d74058bb4de88b72e6d3758cd7b054e963342ffba423314794159d"
+            },
+            {
+              "path": "archive/parts/4f/4f7ed53c46ac33cc225b7a719fd2b72fdf5e96f5964e5b2924deb89623f05eba.part",
+              "size": 3145728,
+              "sha256": "4f7ed53c46ac33cc225b7a719fd2b72fdf5e96f5964e5b2924deb89623f05eba"
+            },
+            {
+              "path": "archive/parts/b5/b5787a4688538b82d178e8c8487833d5f11b5145fc10cb3c0856acb5e1927095.part",
+              "size": 3145728,
+              "sha256": "b5787a4688538b82d178e8c8487833d5f11b5145fc10cb3c0856acb5e1927095"
+            },
+            {
+              "path": "archive/parts/5e/5e078cdacbac95b3aa67daa76865255459bcf1231779595001a2b95846ea3e0c.part",
+              "size": 3145728,
+              "sha256": "5e078cdacbac95b3aa67daa76865255459bcf1231779595001a2b95846ea3e0c"
+            },
+            {
+              "path": "archive/parts/eb/eb9c1663963613b1f69cf5a02e0377641fa803d455770b987515a463cca5be77.part",
+              "size": 3145728,
+              "sha256": "eb9c1663963613b1f69cf5a02e0377641fa803d455770b987515a463cca5be77"
+            },
+            {
+              "path": "archive/parts/f6/f69f7ade2654dc3a20cbf6f67950bd360a45775e6acfaf21f364f8da14b74458.part",
+              "size": 3145728,
+              "sha256": "f69f7ade2654dc3a20cbf6f67950bd360a45775e6acfaf21f364f8da14b74458"
+            },
+            {
+              "path": "archive/parts/a8/a884572edb5a7f5ebce694b6ce6aca53a4507daa013320b277b62ac594dd03df.part",
+              "size": 3145728,
+              "sha256": "a884572edb5a7f5ebce694b6ce6aca53a4507daa013320b277b62ac594dd03df"
+            },
+            {
+              "path": "archive/parts/28/28e02c0fa6c8bb32979ef818a79096e18c00a72a757022061f77fd88deec2f05.part",
+              "size": 3145728,
+              "sha256": "28e02c0fa6c8bb32979ef818a79096e18c00a72a757022061f77fd88deec2f05"
+            },
+            {
+              "path": "archive/parts/60/60a3c2005b4f250e0ac39513f97c56386b77cf01dba2401270a5d4da20abfac7.part",
+              "size": 3145728,
+              "sha256": "60a3c2005b4f250e0ac39513f97c56386b77cf01dba2401270a5d4da20abfac7"
+            },
+            {
+              "path": "archive/parts/07/070a53d185c56dd2f93ddcd27f9f021c9352b636e4bc1e948aa8826218cccf56.part",
+              "size": 3145728,
+              "sha256": "070a53d185c56dd2f93ddcd27f9f021c9352b636e4bc1e948aa8826218cccf56"
+            },
+            {
+              "path": "archive/parts/4e/4e793a873a908f1436090d883b9895fd54e34f425a25bbe9cc19b6cd8054d4fd.part",
+              "size": 3145728,
+              "sha256": "4e793a873a908f1436090d883b9895fd54e34f425a25bbe9cc19b6cd8054d4fd"
+            },
+            {
+              "path": "archive/parts/2f/2f93237a26d65f2ddf085aa6eade60f34272e3cec670e4f6bb05987362a09f39.part",
+              "size": 3145728,
+              "sha256": "2f93237a26d65f2ddf085aa6eade60f34272e3cec670e4f6bb05987362a09f39"
+            },
+            {
+              "path": "archive/parts/37/37242101230caf3c2a81f6abff92da44a204e4d1cb9584b491250f790a75c5cc.part",
+              "size": 3145728,
+              "sha256": "37242101230caf3c2a81f6abff92da44a204e4d1cb9584b491250f790a75c5cc"
+            },
+            {
+              "path": "archive/parts/bb/bb47ef0a1640399fa4d42c49b47ccd93fdc632b5c3894d041a65374afe7e509b.part",
+              "size": 3145728,
+              "sha256": "bb47ef0a1640399fa4d42c49b47ccd93fdc632b5c3894d041a65374afe7e509b"
+            },
+            {
+              "path": "archive/parts/7f/7fd21d3eb35a8d77ae98fedcef7741476326c2569ef5906bf5dc1ef8e685cb18.part",
+              "size": 3145728,
+              "sha256": "7fd21d3eb35a8d77ae98fedcef7741476326c2569ef5906bf5dc1ef8e685cb18"
+            },
+            {
+              "path": "archive/parts/d7/d76feb579b3463cb1c34e6be448b50aa826a5ea8aae3a22c152e16da0f2d3c31.part",
+              "size": 3145728,
+              "sha256": "d76feb579b3463cb1c34e6be448b50aa826a5ea8aae3a22c152e16da0f2d3c31"
+            },
+            {
+              "path": "archive/parts/ca/ca1901dabbda9472116c5e4094d69120dbc1bba802e83db6232197cabc80bd13.part",
+              "size": 3145728,
+              "sha256": "ca1901dabbda9472116c5e4094d69120dbc1bba802e83db6232197cabc80bd13"
+            },
+            {
+              "path": "archive/parts/24/24b48fb487a526f5a178b29ccfed699c228ca7469af7773ac2a823b368b44397.part",
+              "size": 3145728,
+              "sha256": "24b48fb487a526f5a178b29ccfed699c228ca7469af7773ac2a823b368b44397"
+            },
+            {
+              "path": "archive/parts/eb/eb16438dbf75c3cbba9dd6adc9742aead76dd64dbfbb4ac8ad11b888961f3ad6.part",
+              "size": 3145728,
+              "sha256": "eb16438dbf75c3cbba9dd6adc9742aead76dd64dbfbb4ac8ad11b888961f3ad6"
+            },
+            {
+              "path": "archive/parts/af/af8fbb8d30d9206af49549fc3ccb76a09e425a9648a6f80ec4190f5aba408b1f.part",
+              "size": 2756559,
+              "sha256": "af8fbb8d30d9206af49549fc3ccb76a09e425a9648a6f80ec4190f5aba408b1f"
+            }
+          ],
+          "android_manifest": {
+            "versionCode": 2,
+            "versionName": "0.11.4-mms-test2",
+            "package": "tj.aminjon.sadoi.mmstest"
+          }
+        },
+        {
+          "name": "SadoiTojik-0.11.4-MMS-Test2-Source.zip",
+          "kind": "source",
+          "size": 140235995,
+          "sha256": "71fa5f004d9ba535481ab55bf4e4c7ab3826944d7923277f359359ea3b43cc3d",
+          "parts": [
+            {
+              "path": "archive/parts/1a/1abc04c28c1e64208a494399644a594e1af469ecd7d0a98f81b45268675e114b.part",
+              "size": 3145728,
+              "sha256": "1abc04c28c1e64208a494399644a594e1af469ecd7d0a98f81b45268675e114b"
+            },
+            {
+              "path": "archive/parts/6a/6a17ab74e20a16bc11a509b78214d14cacfc5c4d7ee762e1192d9b054727b75c.part",
+              "size": 3145728,
+              "sha256": "6a17ab74e20a16bc11a509b78214d14cacfc5c4d7ee762e1192d9b054727b75c"
+            },
+            {
+              "path": "archive/parts/ec/ec58380efacc96bd6d26137005b230facd5e04c8f19be6d26568d453099c1597.part",
+              "size": 3145728,
+              "sha256": "ec58380efacc96bd6d26137005b230facd5e04c8f19be6d26568d453099c1597"
+            },
+            {
+              "path": "archive/parts/a2/a29c3128439f234fbe09756138e49dc3b2ca1517403236b39dcf7183680eb1bf.part",
+              "size": 3145728,
+              "sha256": "a29c3128439f234fbe09756138e49dc3b2ca1517403236b39dcf7183680eb1bf"
+            },
+            {
+              "path": "archive/parts/33/336360a9e46543bb300abe3ebaa240281c4e40ccbd39f38d360cc48dd46f5589.part",
+              "size": 3145728,
+              "sha256": "336360a9e46543bb300abe3ebaa240281c4e40ccbd39f38d360cc48dd46f5589"
+            },
+            {
+              "path": "archive/parts/59/59474347aa1ddb45c3f81e8f6bf7a45a9447f144b736d5e387ff76d2c985deb1.part",
+              "size": 3145728,
+              "sha256": "59474347aa1ddb45c3f81e8f6bf7a45a9447f144b736d5e387ff76d2c985deb1"
+            },
+            {
+              "path": "archive/parts/fa/facff712e86b98d2d76608f9290aff7a79f69bc8835cfc19d80b519c0959a902.part",
+              "size": 3145728,
+              "sha256": "facff712e86b98d2d76608f9290aff7a79f69bc8835cfc19d80b519c0959a902"
+            },
+            {
+              "path": "archive/parts/18/182a23735607b868dc493d1f87b011221a501fa7e8cec15607ed74354cfeac49.part",
+              "size": 3145728,
+              "sha256": "182a23735607b868dc493d1f87b011221a501fa7e8cec15607ed74354cfeac49"
+            },
+            {
+              "path": "archive/parts/66/669c6076f1d9cf64e56a58b4e399a228d0453d7de6efaff7ae8765d036b1e0cd.part",
+              "size": 3145728,
+              "sha256": "669c6076f1d9cf64e56a58b4e399a228d0453d7de6efaff7ae8765d036b1e0cd"
+            },
+            {
+              "path": "archive/parts/22/22ae42a4cc96279ac5d51a36c552bd016a4abfe9d861660e78b54864ff0ae93d.part",
+              "size": 3145728,
+              "sha256": "22ae42a4cc96279ac5d51a36c552bd016a4abfe9d861660e78b54864ff0ae93d"
+            },
+            {
+              "path": "archive/parts/94/9416ada815475295b815256c45d49bab8697ace1f12afac90a136be5f0f428f9.part",
+              "size": 3145728,
+              "sha256": "9416ada815475295b815256c45d49bab8697ace1f12afac90a136be5f0f428f9"
+            },
+            {
+              "path": "archive/parts/b6/b64b2eef1a5f42689d873cd1c502fce3ce99765c6e8ef2c2064e98a035b500d9.part",
+              "size": 3145728,
+              "sha256": "b64b2eef1a5f42689d873cd1c502fce3ce99765c6e8ef2c2064e98a035b500d9"
+            },
+            {
+              "path": "archive/parts/ea/ea7a2b39c23a19227b6fecf1ecba959ca49789ac3dcb595db5992481d5abc2df.part",
+              "size": 3145728,
+              "sha256": "ea7a2b39c23a19227b6fecf1ecba959ca49789ac3dcb595db5992481d5abc2df"
+            },
+            {
+              "path": "archive/parts/c5/c5b1d3a08ffd50e0108848988a4be2f455e2217ce886110dec46d809d811b6fa.part",
+              "size": 3145728,
+              "sha256": "c5b1d3a08ffd50e0108848988a4be2f455e2217ce886110dec46d809d811b6fa"
+            },
+            {
+              "path": "archive/parts/04/04953f4eef8c4ad1909a35bd031b245362ea2522c14f18eccb77a185843309de.part",
+              "size": 3145728,
+              "sha256": "04953f4eef8c4ad1909a35bd031b245362ea2522c14f18eccb77a185843309de"
+            },
+            {
+              "path": "archive/parts/4f/4fd78ba0fe82e4a7c00f3e5def29895f4026fb5bdf2b0d675db998c0ce90a07e.part",
+              "size": 3145728,
+              "sha256": "4fd78ba0fe82e4a7c00f3e5def29895f4026fb5bdf2b0d675db998c0ce90a07e"
+            },
+            {
+              "path": "archive/parts/7d/7dbb9c1321c587d0a89499101dfae914871b5ee273a35a28a068fa6cba8d999b.part",
+              "size": 3145728,
+              "sha256": "7dbb9c1321c587d0a89499101dfae914871b5ee273a35a28a068fa6cba8d999b"
+            },
+            {
+              "path": "archive/parts/61/616e7178490049acc540b6e87bc75f3963ab115dab00c7e187e1d33cc31c27ce.part",
+              "size": 3145728,
+              "sha256": "616e7178490049acc540b6e87bc75f3963ab115dab00c7e187e1d33cc31c27ce"
+            },
+            {
+              "path": "archive/parts/33/333dfb62f5dfd01a16811e3be7ed759f4432259ebac75e0c9a680d7c01ce39cd.part",
+              "size": 3145728,
+              "sha256": "333dfb62f5dfd01a16811e3be7ed759f4432259ebac75e0c9a680d7c01ce39cd"
+            },
+            {
+              "path": "archive/parts/be/beac6f337ac95c81ee078b5d3e31bba2a7240de08c7dc97f8f66ff43c6b8895f.part",
+              "size": 3145728,
+              "sha256": "beac6f337ac95c81ee078b5d3e31bba2a7240de08c7dc97f8f66ff43c6b8895f"
+            },
+            {
+              "path": "archive/parts/0c/0c1f99c3a7f4dfc02f44d37c3fd6d82b80a808a032f745b2f65da7716c7f5160.part",
+              "size": 3145728,
+              "sha256": "0c1f99c3a7f4dfc02f44d37c3fd6d82b80a808a032f745b2f65da7716c7f5160"
+            },
+            {
+              "path": "archive/parts/37/37676413f8f6b571403d2ca450410c3c6dec2d740ef24faddac67b17992d90a4.part",
+              "size": 3145728,
+              "sha256": "37676413f8f6b571403d2ca450410c3c6dec2d740ef24faddac67b17992d90a4"
+            },
+            {
+              "path": "archive/parts/09/0967750945a70288d4a78bdc5df6d563213cc7b08d770141b172ec3accdc0721.part",
+              "size": 3145728,
+              "sha256": "0967750945a70288d4a78bdc5df6d563213cc7b08d770141b172ec3accdc0721"
+            },
+            {
+              "path": "archive/parts/ce/ce69d9482c87a7256e794e4abfbbd959d952e0b1290e37c6774a04cb3b76463b.part",
+              "size": 3145728,
+              "sha256": "ce69d9482c87a7256e794e4abfbbd959d952e0b1290e37c6774a04cb3b76463b"
+            },
+            {
+              "path": "archive/parts/7e/7e5d310acc63070e63698f3153d789e583760644251c3d0ee9c5a3441a93e181.part",
+              "size": 3145728,
+              "sha256": "7e5d310acc63070e63698f3153d789e583760644251c3d0ee9c5a3441a93e181"
+            },
+            {
+              "path": "archive/parts/74/74b23fd1287fce31e553187beb7ff30a91b5b38bf9777093d444b914a90f99a7.part",
+              "size": 3145728,
+              "sha256": "74b23fd1287fce31e553187beb7ff30a91b5b38bf9777093d444b914a90f99a7"
+            },
+            {
+              "path": "archive/parts/62/628bf870a88c3cfc488029433ea978687994c66a63f6a1e8c9f64af451dc1258.part",
+              "size": 3145728,
+              "sha256": "628bf870a88c3cfc488029433ea978687994c66a63f6a1e8c9f64af451dc1258"
+            },
+            {
+              "path": "archive/parts/60/60b18f1044370ae48b6ee6cc5e5aa0706823f9194a1e45faf3995b1d4fb4e6d3.part",
+              "size": 3145728,
+              "sha256": "60b18f1044370ae48b6ee6cc5e5aa0706823f9194a1e45faf3995b1d4fb4e6d3"
+            },
+            {
+              "path": "archive/parts/9b/9b85f9b5498f351b81859a6083c97111730b7c4927a2a23c95f00c1ac4dfb2a7.part",
+              "size": 3145728,
+              "sha256": "9b85f9b5498f351b81859a6083c97111730b7c4927a2a23c95f00c1ac4dfb2a7"
+            },
+            {
+              "path": "archive/parts/aa/aa3b6064d13e46092fddbc85d4e3736efbcd2347e938039f1f62cefdb67224b9.part",
+              "size": 3145728,
+              "sha256": "aa3b6064d13e46092fddbc85d4e3736efbcd2347e938039f1f62cefdb67224b9"
+            },
+            {
+              "path": "archive/parts/26/26c943e8832a48a3df7f8fdcec7010c0edfae55aa7bdd24f0a1544d2878cc297.part",
+              "size": 3145728,
+              "sha256": "26c943e8832a48a3df7f8fdcec7010c0edfae55aa7bdd24f0a1544d2878cc297"
+            },
+            {
+              "path": "archive/parts/b9/b969a55685823ddc4e9cbd391ae3d9e242c3b6e092509c139dc1fe324eac0a0f.part",
+              "size": 3145728,
+              "sha256": "b969a55685823ddc4e9cbd391ae3d9e242c3b6e092509c139dc1fe324eac0a0f"
+            },
+            {
+              "path": "archive/parts/fd/fdd486b0808ebe3af6b574872af0aa416bd988dc6498f948d17dc4a6783b9a31.part",
+              "size": 3145728,
+              "sha256": "fdd486b0808ebe3af6b574872af0aa416bd988dc6498f948d17dc4a6783b9a31"
+            },
+            {
+              "path": "archive/parts/47/4799757550afadc8c8f9052da1c72c53d06468eb7aa2a447886a864861521138.part",
+              "size": 3145728,
+              "sha256": "4799757550afadc8c8f9052da1c72c53d06468eb7aa2a447886a864861521138"
+            },
+            {
+              "path": "archive/parts/f8/f834088580a2144dd2a9c405ad064b639cc6efea273a14c21c7799254c2c4c0a.part",
+              "size": 3145728,
+              "sha256": "f834088580a2144dd2a9c405ad064b639cc6efea273a14c21c7799254c2c4c0a"
+            },
+            {
+              "path": "archive/parts/93/9361c5cd990b3be5417a8192760acc6a2e2071e3b2ac3cca56c045dd7fae9480.part",
+              "size": 3145728,
+              "sha256": "9361c5cd990b3be5417a8192760acc6a2e2071e3b2ac3cca56c045dd7fae9480"
+            },
+            {
+              "path": "archive/parts/b7/b7dcccc7a440007d5094fd725c07994e24c02483f4f4a4f367bf1e9d7919bd06.part",
+              "size": 3145728,
+              "sha256": "b7dcccc7a440007d5094fd725c07994e24c02483f4f4a4f367bf1e9d7919bd06"
+            },
+            {
+              "path": "archive/parts/56/56b4bbcf71b0b599580319e69bc078427a08e6257f54905002c05e4a226782d2.part",
+              "size": 3145728,
+              "sha256": "56b4bbcf71b0b599580319e69bc078427a08e6257f54905002c05e4a226782d2"
+            },
+            {
+              "path": "archive/parts/fa/faf16a1d063bcec04362aed282e4a15fe332b5b78427f139489b49c12fab39fa.part",
+              "size": 3145728,
+              "sha256": "faf16a1d063bcec04362aed282e4a15fe332b5b78427f139489b49c12fab39fa"
+            },
+            {
+              "path": "archive/parts/19/195f67480ecf1cac1b6eb6dcad23860bd8123c33ce412b88f94b86567d380c56.part",
+              "size": 3145728,
+              "sha256": "195f67480ecf1cac1b6eb6dcad23860bd8123c33ce412b88f94b86567d380c56"
+            },
+            {
+              "path": "archive/parts/eb/eb356722ad9cb4cdd716fe53aa3c847ba9cb3d41c8197904a08eb9d21fa004f2.part",
+              "size": 3145728,
+              "sha256": "eb356722ad9cb4cdd716fe53aa3c847ba9cb3d41c8197904a08eb9d21fa004f2"
+            },
+            {
+              "path": "archive/parts/b0/b01f69cf09361a03f5af3bab119e3b185bb69f93a45ad2c1d10d869fd43ad8ca.part",
+              "size": 3145728,
+              "sha256": "b01f69cf09361a03f5af3bab119e3b185bb69f93a45ad2c1d10d869fd43ad8ca"
+            },
+            {
+              "path": "archive/parts/31/316b452489178a6eb39c77ab2699e557b4a95f47c3df455e484542f0e9f4525d.part",
+              "size": 3145728,
+              "sha256": "316b452489178a6eb39c77ab2699e557b4a95f47c3df455e484542f0e9f4525d"
+            },
+            {
+              "path": "archive/parts/0c/0ccbd6ae6fff43b41ae50392ca0dc402478a7e81c46f518c065e5f960d6ef3f1.part",
+              "size": 3145728,
+              "sha256": "0ccbd6ae6fff43b41ae50392ca0dc402478a7e81c46f518c065e5f960d6ef3f1"
+            },
+            {
+              "path": "archive/parts/39/391173b332bf616bad42f7fe1f5a137f863da95e189658c567cb1c60abb77894.part",
+              "size": 1823963,
+              "sha256": "391173b332bf616bad42f7fe1f5a137f863da95e189658c567cb1c60abb77894"
+            }
+          ],
+          "source_version": "0.11.4-mms-test2"
+        }
+      ],
+      "archive_commit": "298a0cc79480375d73915c9e54862052b60c9cd1"
+    },
+    {
+      "version": "0.11.7",
+      "tag": "v0.11.7",
+      "notes": "Сохранённая сборка Number Groups и соответствующие исходники.",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "SadoiTojik-0.11.7-Number-Groups.apk",
+          "kind": "apk",
+          "size": 22429181,
+          "sha256": "92ae033b844da306fbbe704945ad64ad1199cd16e4d669077422ea80af762b7e",
+          "parts": [
+            {
+              "path": "archive/parts/9f/9fdd43dcf66f911526880e27d09ca82667a62cf40246861c2d054d52bceb700f.part",
+              "size": 3145728,
+              "sha256": "9fdd43dcf66f911526880e27d09ca82667a62cf40246861c2d054d52bceb700f"
+            },
+            {
+              "path": "archive/parts/48/48e001aab573fed3d8c862383da5d4f64c4065546f215edfb1def8f39e881984.part",
+              "size": 3145728,
+              "sha256": "48e001aab573fed3d8c862383da5d4f64c4065546f215edfb1def8f39e881984"
+            },
+            {
+              "path": "archive/parts/17/17cb026d121bc070dbe379283b241b8a29f23c2b554f4b1d7683195b021928be.part",
+              "size": 3145728,
+              "sha256": "17cb026d121bc070dbe379283b241b8a29f23c2b554f4b1d7683195b021928be"
+            },
+            {
+              "path": "archive/parts/c2/c242c4ffc54c9f87ef2a2503fb13652321b9f5a6c0085c3df692178ba580a044.part",
+              "size": 3145728,
+              "sha256": "c242c4ffc54c9f87ef2a2503fb13652321b9f5a6c0085c3df692178ba580a044"
+            },
+            {
+              "path": "archive/parts/29/29380ec84720924c93eb835612a616aee8b97aedd6806064d917abe3c4475d08.part",
+              "size": 3145728,
+              "sha256": "29380ec84720924c93eb835612a616aee8b97aedd6806064d917abe3c4475d08"
+            },
+            {
+              "path": "archive/parts/69/69124df2adc69ddf60948847f22d612053d546d2b516d82ae3196bf03520119f.part",
+              "size": 3145728,
+              "sha256": "69124df2adc69ddf60948847f22d612053d546d2b516d82ae3196bf03520119f"
+            },
+            {
+              "path": "archive/parts/b3/b39cdd2e87731d6b5245cee7213ab296506a67ae9a664931dba99f37d42702d3.part",
+              "size": 3145728,
+              "sha256": "b39cdd2e87731d6b5245cee7213ab296506a67ae9a664931dba99f37d42702d3"
+            },
+            {
+              "path": "archive/parts/4a/4afad52050f7f4643e4b0253e4c2591d22adf533c38528cb7a7e601e2e96b63d.part",
+              "size": 409085,
+              "sha256": "4afad52050f7f4643e4b0253e4c2591d22adf533c38528cb7a7e601e2e96b63d"
+            }
+          ],
+          "android_manifest": {
+            "versionCode": 35,
+            "versionName": "0.11.7",
+            "package": "tj.aminjon.sadoi"
+          }
+        },
+        {
+          "name": "SadoiTojik-0.11.7-Source.zip",
+          "kind": "source",
+          "size": 30532281,
+          "sha256": "4589ae22bc70a4da30b256f7ff3a50462f7d42a9d7d1330ab73894c6ef110001",
+          "parts": [
+            {
+              "path": "archive/parts/dc/dc8fcecd4bdd54b70f6fb04edc4874eeb27cdc5acdcb842df2281793b418f28b.part",
+              "size": 3145728,
+              "sha256": "dc8fcecd4bdd54b70f6fb04edc4874eeb27cdc5acdcb842df2281793b418f28b"
+            },
+            {
+              "path": "archive/parts/b6/b64b50d521c2e5f791f987c81bc50dcc5226bfd541e6c5fd731e92de703af2a1.part",
+              "size": 3145728,
+              "sha256": "b64b50d521c2e5f791f987c81bc50dcc5226bfd541e6c5fd731e92de703af2a1"
+            },
+            {
+              "path": "archive/parts/5c/5c212e6833e195d481fa7e2c683796c686f79ca6caa908434b5ff43f8af82ae1.part",
+              "size": 3145728,
+              "sha256": "5c212e6833e195d481fa7e2c683796c686f79ca6caa908434b5ff43f8af82ae1"
+            },
+            {
+              "path": "archive/parts/db/db1e0ff7c95c2c58cf771eeb0bbb3d3add3ad1b8e1f571edb194e20eca461fd3.part",
+              "size": 3145728,
+              "sha256": "db1e0ff7c95c2c58cf771eeb0bbb3d3add3ad1b8e1f571edb194e20eca461fd3"
+            },
+            {
+              "path": "archive/parts/f2/f26ccfb8a85efb58d2a36f99b55b7601b3a691bc5e07c1adc4e88d9360e59c6e.part",
+              "size": 3145728,
+              "sha256": "f26ccfb8a85efb58d2a36f99b55b7601b3a691bc5e07c1adc4e88d9360e59c6e"
+            },
+            {
+              "path": "archive/parts/80/80e7e68421b8dc9d570c1264a741ed9787735ca7e9d9862831c660b426604a7f.part",
+              "size": 3145728,
+              "sha256": "80e7e68421b8dc9d570c1264a741ed9787735ca7e9d9862831c660b426604a7f"
+            },
+            {
+              "path": "archive/parts/13/1380dc313a016a4dfbadda0ae8c3f8be2baab53f9adc9a8b702757a9896f14ea.part",
+              "size": 3145728,
+              "sha256": "1380dc313a016a4dfbadda0ae8c3f8be2baab53f9adc9a8b702757a9896f14ea"
+            },
+            {
+              "path": "archive/parts/87/873a9a866ed04257b307506f58ea339a918bdc8caa4cc1a90d82960dbfaa5207.part",
+              "size": 3145728,
+              "sha256": "873a9a866ed04257b307506f58ea339a918bdc8caa4cc1a90d82960dbfaa5207"
+            },
+            {
+              "path": "archive/parts/50/5019acf28e39546edfbc2438ffa6edf18aa24fbffa05bc376b65259f707ce05c.part",
+              "size": 3145728,
+              "sha256": "5019acf28e39546edfbc2438ffa6edf18aa24fbffa05bc376b65259f707ce05c"
+            },
+            {
+              "path": "archive/parts/0a/0aab36b92dc6a2e056a3687eac6e6cfc416389dd6937853ab33abacf5cabfeac.part",
+              "size": 2220729,
+              "sha256": "0aab36b92dc6a2e056a3687eac6e6cfc416389dd6937853ab33abacf5cabfeac"
+            }
+          ],
+          "source_version": "0.11.7"
+        }
+      ],
+      "archive_commit": "507491dc16c345e7ac3b4cf01cdabc1e6861a175"
+    },
+    {
+      "version": "0.11.8",
+      "tag": "v0.11.8",
+      "notes": "Последняя найденная сохранённая версия Speech Completion и соответствующие исходники.",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "SadoiTojik-0.11.8-Speech-Completion.apk",
+          "kind": "apk",
+          "size": 22429181,
+          "sha256": "306229e1ce56aca4a3ee09e26aa1588b2953c9f113ee53970f38b0831f9c5ef9",
+          "parts": [
+            {
+              "path": "archive/parts/73/7378750dffe650465c2a3f91f9d05621d68b48deed327208ee6830c303dd10d4.part",
+              "size": 3145728,
+              "sha256": "7378750dffe650465c2a3f91f9d05621d68b48deed327208ee6830c303dd10d4"
+            },
+            {
+              "path": "archive/parts/b0/b02c7358ac893a9286cebb54a64d39f228696fcc66d37a436b5f5c2ebe5e0de2.part",
+              "size": 3145728,
+              "sha256": "b02c7358ac893a9286cebb54a64d39f228696fcc66d37a436b5f5c2ebe5e0de2"
+            },
+            {
+              "path": "archive/parts/58/58e04373110e4533354dca3a477eb2e39f6657185a544015728d105d29bcbf33.part",
+              "size": 3145728,
+              "sha256": "58e04373110e4533354dca3a477eb2e39f6657185a544015728d105d29bcbf33"
+            },
+            {
+              "path": "archive/parts/cb/cb998dccf6d5b3d4b68afd8e889bb3c5f1a32b9354bb5020ae95034389a89b66.part",
+              "size": 3145728,
+              "sha256": "cb998dccf6d5b3d4b68afd8e889bb3c5f1a32b9354bb5020ae95034389a89b66"
+            },
+            {
+              "path": "archive/parts/7b/7b104a5826af8929175f7968973bad1c992d8bcfb4dfcd55edcb4fadc58d6eb3.part",
+              "size": 3145728,
+              "sha256": "7b104a5826af8929175f7968973bad1c992d8bcfb4dfcd55edcb4fadc58d6eb3"
+            },
+            {
+              "path": "archive/parts/e5/e5a0caee43f2005ce5b76c1eaad543804931726bedb3d5b79b2163fe51f3bcdf.part",
+              "size": 3145728,
+              "sha256": "e5a0caee43f2005ce5b76c1eaad543804931726bedb3d5b79b2163fe51f3bcdf"
+            },
+            {
+              "path": "archive/parts/ba/baad96837d988164dcc8a56009edf80554f67f1690863e1cb11ba286ee74d603.part",
+              "size": 3145728,
+              "sha256": "baad96837d988164dcc8a56009edf80554f67f1690863e1cb11ba286ee74d603"
+            },
+            {
+              "path": "archive/parts/fa/fade7eb353c164dcfa2b54ae761ce813376df04caf44b226a5c3990dbaf161b1.part",
+              "size": 409085,
+              "sha256": "fade7eb353c164dcfa2b54ae761ce813376df04caf44b226a5c3990dbaf161b1"
+            }
+          ],
+          "android_manifest": {
+            "versionCode": 36,
+            "versionName": "0.11.8",
+            "package": "tj.aminjon.sadoi"
+          }
+        },
+        {
+          "name": "SadoiTojik-0.11.8-Source.zip",
+          "kind": "source",
+          "size": 30541356,
+          "sha256": "01fae444481e4b3b3eec31a465b6229486688379b02684783fb653d3f48cc36e",
+          "parts": [
+            {
+              "path": "archive/parts/2d/2d067027efa4a04f1ba225fcb5fa8b4362e60c30613cf443f4c1b97081f25e2a.part",
+              "size": 3145728,
+              "sha256": "2d067027efa4a04f1ba225fcb5fa8b4362e60c30613cf443f4c1b97081f25e2a"
+            },
+            {
+              "path": "archive/parts/ad/ad06036571ede0e9582bcf776f1ed7f137c732b752bd279a3dcf807f15c867c2.part",
+              "size": 3145728,
+              "sha256": "ad06036571ede0e9582bcf776f1ed7f137c732b752bd279a3dcf807f15c867c2"
+            },
+            {
+              "path": "archive/parts/a8/a8df2995a8fbd59ed8f1a8d24e89871cb3e8c036f237580a0b1f25a8e351fb0f.part",
+              "size": 3145728,
+              "sha256": "a8df2995a8fbd59ed8f1a8d24e89871cb3e8c036f237580a0b1f25a8e351fb0f"
+            },
+            {
+              "path": "archive/parts/9f/9f915bc657a3b4bc9b25d66ff2c6b945a6118daf4913b07f962d55b920d1ec6e.part",
+              "size": 3145728,
+              "sha256": "9f915bc657a3b4bc9b25d66ff2c6b945a6118daf4913b07f962d55b920d1ec6e"
+            },
+            {
+              "path": "archive/parts/d0/d02d6974f7678f880affcb9395512082907fe63516cf4447f1676da9b47ffcaa.part",
+              "size": 3145728,
+              "sha256": "d02d6974f7678f880affcb9395512082907fe63516cf4447f1676da9b47ffcaa"
+            },
+            {
+              "path": "archive/parts/d1/d102e3ffb15673012730798110ca25f7a864ad3b7e183d31d9789fbef518ae86.part",
+              "size": 3145728,
+              "sha256": "d102e3ffb15673012730798110ca25f7a864ad3b7e183d31d9789fbef518ae86"
+            },
+            {
+              "path": "archive/parts/1a/1abd6f2f668241c69cfeab656096ca14b58a31b95d04b5485d8bddd244abf524.part",
+              "size": 3145728,
+              "sha256": "1abd6f2f668241c69cfeab656096ca14b58a31b95d04b5485d8bddd244abf524"
+            },
+            {
+              "path": "archive/parts/13/132a2df232a4e19be2ce5fbc66ff2967e054da1a05b79b44dad7e7b51e2a36ff.part",
+              "size": 3145728,
+              "sha256": "132a2df232a4e19be2ce5fbc66ff2967e054da1a05b79b44dad7e7b51e2a36ff"
+            },
+            {
+              "path": "archive/parts/ea/ea7bef42d05d53f1b713d252f24b689df7dc35aec06677d513e61ce2f1213756.part",
+              "size": 3145728,
+              "sha256": "ea7bef42d05d53f1b713d252f24b689df7dc35aec06677d513e61ce2f1213756"
+            },
+            {
+              "path": "archive/parts/eb/eb1574777277c4e34f9a0830a48e079571bea0e0bba56a917db1b60f83382264.part",
+              "size": 2229804,
+              "sha256": "eb1574777277c4e34f9a0830a48e079571bea0e0bba56a917db1b60f83382264"
+            }
+          ],
+          "source_version": "0.11.8"
+        }
+      ],
+      "archive_commit": "b33cf4cfc3252f008aa3a3804ec8515bb197fc35"
+    }
+  ]
 }
