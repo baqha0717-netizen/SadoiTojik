@@ -1,0 +1,120 @@
+{
+  "version": "0.11.8",
+  "tag": "v0.11.8",
+  "notes": "Последняя найденная сохранённая версия Speech Completion и соответствующие исходники.",
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SadoiTojik-0.11.8-Speech-Completion.apk",
+      "kind": "apk",
+      "size": 22429181,
+      "sha256": "306229e1ce56aca4a3ee09e26aa1588b2953c9f113ee53970f38b0831f9c5ef9",
+      "parts": [
+        {
+          "path": "archive/parts/73/7378750dffe650465c2a3f91f9d05621d68b48deed327208ee6830c303dd10d4.part",
+          "size": 3145728,
+          "sha256": "7378750dffe650465c2a3f91f9d05621d68b48deed327208ee6830c303dd10d4"
+        },
+        {
+          "path": "archive/parts/b0/b02c7358ac893a9286cebb54a64d39f228696fcc66d37a436b5f5c2ebe5e0de2.part",
+          "size": 3145728,
+          "sha256": "b02c7358ac893a9286cebb54a64d39f228696fcc66d37a436b5f5c2ebe5e0de2"
+        },
+        {
+          "path": "archive/parts/58/58e04373110e4533354dca3a477eb2e39f6657185a544015728d105d29bcbf33.part",
+          "size": 3145728,
+          "sha256": "58e04373110e4533354dca3a477eb2e39f6657185a544015728d105d29bcbf33"
+        },
+        {
+          "path": "archive/parts/cb/cb998dccf6d5b3d4b68afd8e889bb3c5f1a32b9354bb5020ae95034389a89b66.part",
+          "size": 3145728,
+          "sha256": "cb998dccf6d5b3d4b68afd8e889bb3c5f1a32b9354bb5020ae95034389a89b66"
+        },
+        {
+          "path": "archive/parts/7b/7b104a5826af8929175f7968973bad1c992d8bcfb4dfcd55edcb4fadc58d6eb3.part",
+          "size": 3145728,
+          "sha256": "7b104a5826af8929175f7968973bad1c992d8bcfb4dfcd55edcb4fadc58d6eb3"
+        },
+        {
+          "path": "archive/parts/e5/e5a0caee43f2005ce5b76c1eaad543804931726bedb3d5b79b2163fe51f3bcdf.part",
+          "size": 3145728,
+          "sha256": "e5a0caee43f2005ce5b76c1eaad543804931726bedb3d5b79b2163fe51f3bcdf"
+        },
+        {
+          "path": "archive/parts/ba/baad96837d988164dcc8a56009edf80554f67f1690863e1cb11ba286ee74d603.part",
+          "size": 3145728,
+          "sha256": "baad96837d988164dcc8a56009edf80554f67f1690863e1cb11ba286ee74d603"
+        },
+        {
+          "path": "archive/parts/fa/fade7eb353c164dcfa2b54ae761ce813376df04caf44b226a5c3990dbaf161b1.part",
+          "size": 409085,
+          "sha256": "fade7eb353c164dcfa2b54ae761ce813376df04caf44b226a5c3990dbaf161b1"
+        }
+      ],
+      "android_manifest": {
+        "versionCode": 36,
+        "versionName": "0.11.8",
+        "package": "tj.aminjon.sadoi"
+      }
+    },
+    {
+      "name": "SadoiTojik-0.11.8-Source.zip",
+      "kind": "source",
+      "size": 30541356,
+      "sha256": "01fae444481e4b3b3eec31a465b6229486688379b02684783fb653d3f48cc36e",
+      "parts": [
+        {
+          "path": "archive/parts/2d/2d067027efa4a04f1ba225fcb5fa8b4362e60c30613cf443f4c1b97081f25e2a.part",
+          "size": 3145728,
+          "sha256": "2d067027efa4a04f1ba225fcb5fa8b4362e60c30613cf443f4c1b97081f25e2a"
+        },
+        {
+          "path": "archive/parts/ad/ad06036571ede0e9582bcf776f1ed7f137c732b752bd279a3dcf807f15c867c2.part",
+          "size": 3145728,
+          "sha256": "ad06036571ede0e9582bcf776f1ed7f137c732b752bd279a3dcf807f15c867c2"
+        },
+        {
+          "path": "archive/parts/a8/a8df2995a8fbd59ed8f1a8d24e89871cb3e8c036f237580a0b1f25a8e351fb0f.part",
+          "size": 3145728,
+          "sha256": "a8df2995a8fbd59ed8f1a8d24e89871cb3e8c036f237580a0b1f25a8e351fb0f"
+        },
+        {
+          "path": "archive/parts/9f/9f915bc657a3b4bc9b25d66ff2c6b945a6118daf4913b07f962d55b920d1ec6e.part",
+          "size": 3145728,
+          "sha256": "9f915bc657a3b4bc9b25d66ff2c6b945a6118daf4913b07f962d55b920d1ec6e"
+        },
+        {
+          "path": "archive/parts/d0/d02d6974f7678f880affcb9395512082907fe63516cf4447f1676da9b47ffcaa.part",
+          "size": 3145728,
+          "sha256": "d02d6974f7678f880affcb9395512082907fe63516cf4447f1676da9b47ffcaa"
+        },
+        {
+          "path": "archive/parts/d1/d102e3ffb15673012730798110ca25f7a864ad3b7e183d31d9789fbef518ae86.part",
+          "size": 3145728,
+          "sha256": "d102e3ffb15673012730798110ca25f7a864ad3b7e183d31d9789fbef518ae86"
+        },
+        {
+          "path": "archive/parts/1a/1abd6f2f668241c69cfeab656096ca14b58a31b95d04b5485d8bddd244abf524.part",
+          "size": 3145728,
+          "sha256": "1abd6f2f668241c69cfeab656096ca14b58a31b95d04b5485d8bddd244abf524"
+        },
+        {
+          "path": "archive/parts/13/132a2df232a4e19be2ce5fbc66ff2967e054da1a05b79b44dad7e7b51e2a36ff.part",
+          "size": 3145728,
+          "sha256": "132a2df232a4e19be2ce5fbc66ff2967e054da1a05b79b44dad7e7b51e2a36ff"
+        },
+        {
+          "path": "archive/parts/ea/ea7bef42d05d53f1b713d252f24b689df7dc35aec06677d513e61ce2f1213756.part",
+          "size": 3145728,
+          "sha256": "ea7bef42d05d53f1b713d252f24b689df7dc35aec06677d513e61ce2f1213756"
+        },
+        {
+          "path": "archive/parts/eb/eb1574777277c4e34f9a0830a48e079571bea0e0bba56a917db1b60f83382264.part",
+          "size": 2229804,
+          "sha256": "eb1574777277c4e34f9a0830a48e079571bea0e0bba56a917db1b60f83382264"
+        }
+      ],
+      "source_version": "0.11.8"
+    }
+  ]
+}
