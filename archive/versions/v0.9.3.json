@@ -1,0 +1,67 @@
+{
+  "version": "0.9.3",
+  "tag": "v0.9.3",
+  "notes": "Сохранились исходники. Оригинальный установочный APK этой версии пока не найден.",
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SadoiTojik-0.9.3-Source.zip",
+      "kind": "source",
+      "size": 30312706,
+      "sha256": "6c7dff4dc0fe727e6baca3f4ab31589c5a685480e842712a0d37a10d48b74802",
+      "parts": [
+        {
+          "path": "archive/parts/c6/c6a035b70b43ade425a284db64b5ec38691be0cd869de447ebaa50a6df558150.part",
+          "size": 3145728,
+          "sha256": "c6a035b70b43ade425a284db64b5ec38691be0cd869de447ebaa50a6df558150"
+        },
+        {
+          "path": "archive/parts/40/40b483780800531341bee170bfe22c76d3243e2ae640406815f39635a6e03548.part",
+          "size": 3145728,
+          "sha256": "40b483780800531341bee170bfe22c76d3243e2ae640406815f39635a6e03548"
+        },
+        {
+          "path": "archive/parts/ac/ac21e7b3201022c6a24568889ccc805f4ef4c6de4197fd605fadaf150023e615.part",
+          "size": 3145728,
+          "sha256": "ac21e7b3201022c6a24568889ccc805f4ef4c6de4197fd605fadaf150023e615"
+        },
+        {
+          "path": "archive/parts/03/0369773d684dea021c99877cc65d3c20d4bd5bfbdb3e88c32dc00ae0005eddc3.part",
+          "size": 3145728,
+          "sha256": "0369773d684dea021c99877cc65d3c20d4bd5bfbdb3e88c32dc00ae0005eddc3"
+        },
+        {
+          "path": "archive/parts/bf/bf44ae122b870328aa8b4abffed208cc4227a0d194ffba5fa50973e6855205e8.part",
+          "size": 3145728,
+          "sha256": "bf44ae122b870328aa8b4abffed208cc4227a0d194ffba5fa50973e6855205e8"
+        },
+        {
+          "path": "archive/parts/f9/f96c8adf0e057cc2e64a279abcd04f330534feae3b591951f06a81d6852e769f.part",
+          "size": 3145728,
+          "sha256": "f96c8adf0e057cc2e64a279abcd04f330534feae3b591951f06a81d6852e769f"
+        },
+        {
+          "path": "archive/parts/7b/7b3366c44162943c92a1ce13f52c31036e7240ad102cf841f1b389ab35a61841.part",
+          "size": 3145728,
+          "sha256": "7b3366c44162943c92a1ce13f52c31036e7240ad102cf841f1b389ab35a61841"
+        },
+        {
+          "path": "archive/parts/80/807ac82909a9991388b102bc5d4f6d4ded21b72f3dd5a31c5e3a7f95faa2a48a.part",
+          "size": 3145728,
+          "sha256": "807ac82909a9991388b102bc5d4f6d4ded21b72f3dd5a31c5e3a7f95faa2a48a"
+        },
+        {
+          "path": "archive/parts/82/82a3cc7d0043495e27c0028d5b1b87b88039d59a7e2d8b2b8078aef650431b1d.part",
+          "size": 3145728,
+          "sha256": "82a3cc7d0043495e27c0028d5b1b87b88039d59a7e2d8b2b8078aef650431b1d"
+        },
+        {
+          "path": "archive/parts/48/48968f9026241d0fd6da6efe695d7b01e3b1b79806320b43ac9b89118d72fd30.part",
+          "size": 2001154,
+          "sha256": "48968f9026241d0fd6da6efe695d7b01e3b1b79806320b43ac9b89118d72fd30"
+        }
+      ],
+      "source_version": "0.9.3"
+    }
+  ]
+}
