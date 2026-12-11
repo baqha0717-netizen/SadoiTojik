@@ -1,0 +1,130 @@
+{
+  "version": "0.8.0",
+  "tag": "v0.8.0",
+  "notes": "Сохранённая платная редакция. Отдельный идентификатор приложения tj.aminjon.sadoi.paid.",
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SadoiTojik-0.8.0-Paid-Android10plus.apk",
+      "kind": "apk",
+      "size": 26565261,
+      "sha256": "7e8816e38d21b3ddc4669a516710c33dff17cbbd710c6c0f1434e198e8a33ffe",
+      "parts": [
+        {
+          "path": "archive/parts/25/25d1bc272a1bf8790128e933808bbc628f041079fe6ddce0fedb0c9e7f323bba.part",
+          "size": 3145728,
+          "sha256": "25d1bc272a1bf8790128e933808bbc628f041079fe6ddce0fedb0c9e7f323bba"
+        },
+        {
+          "path": "archive/parts/4b/4b2467a795e33a8c288a1bcb54c7c8ecab367dcdb9f0974c8cffd49145bcc90a.part",
+          "size": 3145728,
+          "sha256": "4b2467a795e33a8c288a1bcb54c7c8ecab367dcdb9f0974c8cffd49145bcc90a"
+        },
+        {
+          "path": "archive/parts/5a/5a20e9e4d575e2189d580c4aecee54a3e651730a4beb94d556f80cf3880c36b3.part",
+          "size": 3145728,
+          "sha256": "5a20e9e4d575e2189d580c4aecee54a3e651730a4beb94d556f80cf3880c36b3"
+        },
+        {
+          "path": "archive/parts/e9/e9eafe98463be3f4bc15b16e70411b67497662423c1d7670240f6a724069a3f4.part",
+          "size": 3145728,
+          "sha256": "e9eafe98463be3f4bc15b16e70411b67497662423c1d7670240f6a724069a3f4"
+        },
+        {
+          "path": "archive/parts/20/206ebd67563eea5f3959d16f912d1720bad7310927455b11e056ecb8dc7841ce.part",
+          "size": 3145728,
+          "sha256": "206ebd67563eea5f3959d16f912d1720bad7310927455b11e056ecb8dc7841ce"
+        },
+        {
+          "path": "archive/parts/bc/bc3b1e4b884320c6c35f42405f3f47dd2ac7e2f359bcf739cf3454a9eadcdb8f.part",
+          "size": 3145728,
+          "sha256": "bc3b1e4b884320c6c35f42405f3f47dd2ac7e2f359bcf739cf3454a9eadcdb8f"
+        },
+        {
+          "path": "archive/parts/4c/4c8f09edc877876ca7809a598ce9f5cd61224cea5b4361569bb66c19e214d737.part",
+          "size": 3145728,
+          "sha256": "4c8f09edc877876ca7809a598ce9f5cd61224cea5b4361569bb66c19e214d737"
+        },
+        {
+          "path": "archive/parts/0c/0c11656160b7af55df0412cf74be63ce5e5e63e8a9a9d706e36942099fe062b0.part",
+          "size": 3145728,
+          "sha256": "0c11656160b7af55df0412cf74be63ce5e5e63e8a9a9d706e36942099fe062b0"
+        },
+        {
+          "path": "archive/parts/bb/bb9ee7bb6b7c0b79644b408361966eea173f344030b0feb84f7171bd7ae49321.part",
+          "size": 1399437,
+          "sha256": "bb9ee7bb6b7c0b79644b408361966eea173f344030b0feb84f7171bd7ae49321"
+        }
+      ],
+      "android_manifest": {
+        "versionCode": 1,
+        "versionName": "0.8.0",
+        "package": "tj.aminjon.sadoi.paid"
+      }
+    },
+    {
+      "name": "SadoiTojik-0.8.0-Paid-Source.zip",
+      "kind": "source",
+      "size": 32982818,
+      "sha256": "7b01c1623f96bb5f38ae702d4fe575d19aa7e071e7b41f22f64999efeb14c513",
+      "parts": [
+        {
+          "path": "archive/parts/06/06c12d9fd4778da80e7f495e0fcd7cb9ad03d5375d5f7ef7fb9ebd663eb841dd.part",
+          "size": 3145728,
+          "sha256": "06c12d9fd4778da80e7f495e0fcd7cb9ad03d5375d5f7ef7fb9ebd663eb841dd"
+        },
+        {
+          "path": "archive/parts/aa/aa784151b89ed2f38b3710c68ac94606d28c3cb8f6af9a94ed60425fceddebe9.part",
+          "size": 3145728,
+          "sha256": "aa784151b89ed2f38b3710c68ac94606d28c3cb8f6af9a94ed60425fceddebe9"
+        },
+        {
+          "path": "archive/parts/90/909e1736240a75953f33e3432303046e736eab9306be977fbe1754d6f1891ac9.part",
+          "size": 3145728,
+          "sha256": "909e1736240a75953f33e3432303046e736eab9306be977fbe1754d6f1891ac9"
+        },
+        {
+          "path": "archive/parts/68/689841c7ba7d8ba72478d51a184ff051bf5a52b559d7ae41f3afcb0028539333.part",
+          "size": 3145728,
+          "sha256": "689841c7ba7d8ba72478d51a184ff051bf5a52b559d7ae41f3afcb0028539333"
+        },
+        {
+          "path": "archive/parts/cf/cfa192ffc3d0844c61924b578df786978128615966fd9c2b7f127322f0db727a.part",
+          "size": 3145728,
+          "sha256": "cfa192ffc3d0844c61924b578df786978128615966fd9c2b7f127322f0db727a"
+        },
+        {
+          "path": "archive/parts/5b/5bdd0362fbfa669f9d790f6cb36510b02aa4f5c42d5c706ef259feb94f032523.part",
+          "size": 3145728,
+          "sha256": "5bdd0362fbfa669f9d790f6cb36510b02aa4f5c42d5c706ef259feb94f032523"
+        },
+        {
+          "path": "archive/parts/f1/f132f5f932d66c60c0757290ca8e18723e744edf0f8b788ace16dad67bc97e88.part",
+          "size": 3145728,
+          "sha256": "f132f5f932d66c60c0757290ca8e18723e744edf0f8b788ace16dad67bc97e88"
+        },
+        {
+          "path": "archive/parts/27/2740050b4d3aa6a400c7ecb53026536d7dd96cd1377c51024cd00d7a9735ffb7.part",
+          "size": 3145728,
+          "sha256": "2740050b4d3aa6a400c7ecb53026536d7dd96cd1377c51024cd00d7a9735ffb7"
+        },
+        {
+          "path": "archive/parts/dd/ddcf17dada51f9f1af90e913d02fc5efbb4bb1a2618fdf26b0593c599f6f293e.part",
+          "size": 3145728,
+          "sha256": "ddcf17dada51f9f1af90e913d02fc5efbb4bb1a2618fdf26b0593c599f6f293e"
+        },
+        {
+          "path": "archive/parts/af/af8e8818c5e36a7ffd7e0f47b7165df84ce9266eeb3404a5bb285c5a23d0af66.part",
+          "size": 3145728,
+          "sha256": "af8e8818c5e36a7ffd7e0f47b7165df84ce9266eeb3404a5bb285c5a23d0af66"
+        },
+        {
+          "path": "archive/parts/81/81fe617693f02bd910b8d4801f2183b8d13f5f768ab4e8b2a5bee775c4d4af15.part",
+          "size": 1525538,
+          "sha256": "81fe617693f02bd910b8d4801f2183b8d13f5f768ab4e8b2a5bee775c4d4af15"
+        }
+      ],
+      "source_version": "0.8.0"
+    }
+  ]
+}
