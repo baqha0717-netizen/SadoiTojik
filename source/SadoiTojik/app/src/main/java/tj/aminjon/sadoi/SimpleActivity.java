@@ -8,9 +8,10 @@ import android.widget.*;
 public abstract class SimpleActivity extends Activity {
     protected static final int BG=ScreenUi.BG,INK=ScreenUi.INK,MINT=ScreenUi.MINT;
     protected boolean tajik;protected LinearLayout body;
-    protected String tr(String ru,String tg){return tajik?tg:ru;}
+    @Override protected void attachBaseContext(android.content.Context base){super.attachBaseContext(UiLanguage.wrap(base));}
+    protected String tr(String ru,String tg){return UiLanguage.text(this,ru,tg);}
     protected int dp(int n){return ScreenUi.dp(this,n);}
-    @Override public void onCreate(Bundle state){super.onCreate(state);tajik=getSharedPreferences("sadoi",MODE_PRIVATE).getBoolean("tajik",false);}
+    @Override public void onCreate(Bundle state){super.onCreate(state);tajik=UiLanguage.tajik(this);}
     protected void page(String title){
         LinearLayout root=new LinearLayout(this);root.setOrientation(1);root.setBackgroundColor(BG);
         LinearLayout toolbar=new LinearLayout(this);toolbar.setGravity(android.view.Gravity.CENTER_VERTICAL);toolbar.setPadding(dp(16),dp(10),dp(20),dp(10));

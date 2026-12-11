@@ -1,0 +1,34 @@
+SadoiTojik — Help
+
+Interface language
+On first launch the interface follows the phone's language. Russian, Tajik, English and Persian are supported. Unsupported languages fall back to English. In Settings → Interface language, choose Follow phone language or a language manually. Persian uses a right-to-left layout. Changing the interface language does not change the reading language: all three voices speak Tajik.
+
+Reading
+On the Read tab, enter up to 3500 characters and tap Read text. Stop reading interrupts playback. Character by character reads individual letters and symbols. Test examples include Tajik letters, punctuation, emoji, times and numbers. Your draft and selected tab are preserved when the screen is recreated.
+
+Voices
+Choose Firdavs, Firuz or Safarhuja and use Preview voice. Use the selected voice makes this choice apply to other apps. Turn it off to let a screen reader or another TTS client choose the voice. The voice models are bundled; speech works offline.
+
+Android and screen readers
+In Android text-to-speech settings, select SadoiTojik — TTS and Tajik. Jieshuo, TalkBack and other screen readers may have separate engine and language settings. Select the engine there too if needed. The app does not read those private settings. Use Connection test to test the chosen voice directly and the system engine separately.
+
+Speech settings
+Set preview speed, native pitch and engine volume. Screen reader speed is controlled by the screen reader. Choose whether to name all punctuation or only standalone symbols. Select which symbols to announce, whether to skip emoji, and how to group phone numbers. The grouped modes read the final four phone digits as two pairs; leading zeros are preserved. Time and decimal numbers are prepared in Tajik.
+
+Pauses and sound
+Reading presets change this app's preview speed. Custom punctuation pauses, tone controls, volume leveling and smooth transitions apply to new utterances. Disable the optional processing for the original sound. These controls do not retrain voice models or fix pronunciation.
+
+Dictionaries
+Use pronunciation dictionary collections for your words and phrases. Collections can apply to all voices or a single voice. The text document is not changed. Rules are not applied in character-by-character mode. Built-in dictionaries let you review names for symbols, letters, units, abbreviations, months and days and correct their Tajik readings. Changes affect this phone only.
+
+Backup
+Import and backup supports JSON/TXT dictionaries and a full settings backup. Review an import before applying it. You can undo the last import or restore. Dictionary files may contain your personal names or words; choose recipients yourself. Voice models, read text and diagnostic logs are not included in settings backups.
+
+GitHub updates
+Open Settings → GitHub updates to check for a new stable version and download its APK. If enabled, a small update check also runs when the app opens, at most once a day. No download or installation occurs automatically. Downloads are checked against published SHA-256 checksums. The package, newer version code and signing certificate are checked before the installer opens. Android asks you to allow installation from this app when needed and to confirm installation. Internet is required for checking and downloading, not for speech. A private or unpublished repository cannot provide public updates.
+
+Diagnostics
+Run both connection tests. Reports describe engine selection, loading, synthesis and audio delivery; they cannot prove that sound was physically audible. Errors are saved separately even when routine logging is off. Save a TXT report or preview it before sharing. Reports omit read text and dictionary contents. Android may not provide details for every crash. Technical report codes retain their diagnostic spelling across interface languages.
+
+Installing this update
+Version 0.11.9 updates the main tj.aminjon.sadoi application using its existing signing key. Install over the previous main version to preserve data. The old paid edition and experimental MMS application have separate package identities.

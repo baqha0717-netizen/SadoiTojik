@@ -9,10 +9,10 @@ import android.widget.*;
 public final class JournalDialog extends DialogFragment {
     private boolean tajik,busy,destroyed;private TextView status;
     private final java.util.concurrent.ExecutorService worker=java.util.concurrent.Executors.newSingleThreadExecutor();
-    private String tr(String ru,String tg){return tajik?tg:ru;}
+    private String tr(String ru,String tg){return UiLanguage.text(getActivity(),ru,tg);}
     public static void show(Activity activity){if(activity.getFragmentManager().findFragmentByTag("sadoi_journal")==null)new JournalDialog().show(activity.getFragmentManager(),"sadoi_journal");}
     @Override public Dialog onCreateDialog(Bundle state){
-        Activity a=getActivity();tajik=a.getSharedPreferences("sadoi",Context.MODE_PRIVATE).getBoolean("tajik",false);
+        Activity a=getActivity();tajik=UiLanguage.tajik(a);
         ScrollView scroll=new ScrollView(a);LinearLayout body=new LinearLayout(a);body.setOrientation(1);int p=ScreenUi.dp(a,16);body.setPadding(p,0,p,p);scroll.addView(body);
         CheckBox enabled=new CheckBox(a);enabled.setText(tr("Вести диагностический журнал","Сабти журнали ташхисӣ"));enabled.setTextSize(18);enabled.setTextColor(ScreenUi.INK);enabled.setMinHeight(ScreenUi.dp(a,56));enabled.setChecked(DiagnosticLog.enabled(a));enabled.setOnCheckedChangeListener((b,on)->{DiagnosticLog.setEnabled(a,on);status.setText(on?tr("Запись обычных событий включена","Сабти рӯйдодҳои одӣ фаъол аст"):tr("Запись обычных событий выключена","Сабти рӯйдодҳои одӣ хомӯш аст"));});body.addView(enabled);
         body.addView(ScreenUi.button(a,tr("Поделиться журналом","Фиристодани журнал"),false,()->run(false)));

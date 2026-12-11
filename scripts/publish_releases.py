@@ -32,7 +32,7 @@ def request(url, data=None, content_type='application/json', method=None):
         return json.load(response)
 
 
-def release_for(version):
+def release_for(version, latest_tag):
     url = API + '/repos/' + REPOSITORY + '/releases'
     tag = urllib.parse.quote(version['tag'], safe='')
     try:
@@ -48,7 +48,7 @@ def release_for(version):
         'body': notes,
         'prerelease': version['prerelease'],
         'draft': False,
-        'make_latest': 'true' if version['version'] == '0.11.8' else 'false',
+        'make_latest': 'true' if version['tag'] == latest_tag else 'false',
     })
 
 
@@ -72,7 +72,7 @@ def upload(release, path, digest):
 
 
 def extract_latest_source(catalog):
-    latest = [v for v in catalog['versions'] if v['version'] == '0.11.8']
+    latest = [v for v in catalog['versions'] if not v['prerelease'] and any(a['kind'] == 'source' for a in v['assets'])][-1:]
     if not latest:
         return
     source = next(a for a in latest[0]['assets'] if a['kind'] == 'source')
@@ -102,6 +102,7 @@ def extract_latest_source(catalog):
 
 def main():
     catalog = json.loads((ROOT / 'archive' / 'catalog.json').read_text())
+    latest_tag = next(v['tag'] for v in reversed(catalog['versions']) if not v['prerelease'])
     for version in catalog['versions']:
         folder = ROOT / 'restored' / version['tag']
         assets = []
@@ -118,7 +119,7 @@ def main():
         checksum_path = folder / 'SHA256SUMS.txt'
         checksum_path.write_text('\n'.join(sums) + '\n')
         assets.append((checksum_path, hashlib.sha256(checksum_path.read_bytes()).hexdigest()))
-        release = release_for(version)
+        release = release_for(version, latest_tag)
         for path, digest in assets:
             upload(release, path, digest)
     extract_latest_source(catalog)

@@ -70,6 +70,6 @@ public final class ScreenUi {
         fill.setStroke(dp(c,1),new ColorStateList(new int[][]{{android.R.attr.state_focused},{}},new int[]{MINT,selected?MINT:CARD}));
         button.setBackground(new RippleDrawable(ColorStateList.valueOf(0x447ee4cf),fill,null));
     }
-    public static void insets(View root){root.setOnApplyWindowInsetsListener((v,i)->{v.setPadding(i.getSystemWindowInsetLeft(),i.getSystemWindowInsetTop(),i.getSystemWindowInsetRight(),i.getSystemWindowInsetBottom());return i;});root.requestApplyInsets();}
+    public static void insets(View root){root.setLayoutDirection(UiLocalePolicy.rtl(UiLanguage.language(root.getContext()))?View.LAYOUT_DIRECTION_RTL:View.LAYOUT_DIRECTION_LTR);root.setOnApplyWindowInsetsListener((v,i)->{v.setPadding(i.getSystemWindowInsetLeft(),i.getSystemWindowInsetTop(),i.getSystemWindowInsetRight(),i.getSystemWindowInsetBottom());return i;});root.requestApplyInsets();}
     private ScreenUi(){}
 }

@@ -18,10 +18,11 @@ public final class PronunciationActivity extends Activity {
     private SharedPreferences preferences;
     private final Handler handler=new Handler(Looper.getMainLooper());
     private String groupId=PronunciationCatalog.DEFAULT_ID,query="";private int listPage;
-    private String tr(String ru,String tg){return tajik?tg:ru;}
+    @Override protected void attachBaseContext(android.content.Context base){super.attachBaseContext(UiLanguage.wrap(base));}
+    private String tr(String ru,String tg){return UiLanguage.text(this,ru,tg);}
     private int dp(int value){return Math.round(value*getResources().getDisplayMetrics().density);}
     @Override public void onCreate(Bundle state){
-        super.onCreate(state);preferences=getSharedPreferences("sadoi",MODE_PRIVATE);tajik=preferences.getBoolean("tajik",false);groupId=state==null?preferences.getString("dictionary_active_group",PronunciationCatalog.DEFAULT_ID):state.getString("group",PronunciationCatalog.DEFAULT_ID);if(state!=null){query=state.getString("query","");listPage=state.getInt("listPage",0);}render(-2);
+        super.onCreate(state);preferences=getSharedPreferences("sadoi",MODE_PRIVATE);tajik=UiLanguage.tajik(this);groupId=state==null?preferences.getString("dictionary_active_group",PronunciationCatalog.DEFAULT_ID):state.getString("group",PronunciationCatalog.DEFAULT_ID);if(state!=null){query=state.getString("query","");listPage=state.getInt("listPage",0);}render(-2);
         tts=new TextToSpeech(this,status->handler.post(()->{
             if(destroyed||tts==null)return;
             if(status==TextToSpeech.SUCCESS){tts.setLanguage(new Locale("tg","TJ"));ready=true;}
@@ -62,7 +63,7 @@ public final class PronunciationActivity extends Activity {
         if(entries.isEmpty())body.addView(label(tr("Словарь пока пуст. Добавьте первое исправление произношения.","Луғат ҳоло холӣ аст. Аввалин ислоҳи талаффузро илова кунед."),18,false));
         if(focusIndex!=-2){final View target=focus;scroll.post(()->{scroll.scrollTo(0,oldY);target.performAccessibilityAction(AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS,null);});}
     }
-    private String scope(String voice){if(LanguagePolicy.NEURAL.equals(voice))return tr("Удалённый пробный голос — набор выключен","Овози озмоишӣ нест шуд — маҷмуа хомӯш аст");return PronunciationCatalog.ALL.equals(voice)?tr("Все голоса","Ҳамаи овозҳо"):LanguagePolicy.displayName(voice,tajik);}
+    private String scope(String voice){if(LanguagePolicy.NEURAL.equals(voice))return tr("Удалённый пробный голос — набор выключен","Овози озмоишӣ нест шуд — маҷмуа хомӯш аст");return PronunciationCatalog.ALL.equals(voice)?tr("Все голоса","Ҳамаи овозҳо"):UiLanguage.voice(this,voice);}
     private String groupName(PronunciationCatalog.Group g){return PronunciationCatalog.DEFAULT_ID.equals(g.id)&&"Мой словарь".equals(g.name)?tr("Мой словарь","Луғати ман"):g.name;}
     private void collectionControls(LinearLayout body){
         PronunciationCatalog catalog=PronunciationStore.catalog(this);if(catalog.find(groupId)==null)groupId=catalog.groups.isEmpty()?"":catalog.groups.get(0).id;preferences.edit().putString("dictionary_active_group",groupId).apply();

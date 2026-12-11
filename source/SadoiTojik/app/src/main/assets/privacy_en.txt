@@ -1,0 +1,13 @@
+Privacy
+
+Speech is generated offline using the three bundled Tajik voices. The app does not upload read text, pronunciation dictionaries, voice settings or diagnostic logs automatically.
+
+Your draft, settings and dictionary changes are kept in this app's private storage on the phone. System cloud backup is disabled. Manual settings backups may include personal words and names; choose where to save or share them yourself.
+
+The GitHub update feature uses an internet connection to request public release metadata, checksums and APK files from GitHub and its download servers. A check may run when the app opens, at most once per day; disable it on the GitHub updates page if preferred. GitHub receives normal connection information such as your IP address and the app version in the User-Agent. No password, account token, read text or dictionary is included. Updates are downloaded only when you tap Download and installed only after Android confirmation. If checking fails, offline speech remains available.
+
+Downloaded updates are stored in the app's private cache. The installer receives temporary read access to the verified APK only. The app checks its checksum, package, newer version code and signing certificate before opening the installer. The updater does not contain the author's GitHub credentials or signing key.
+
+Routine diagnostic logging is optional. Error records are kept separately. Logs contain technical device and engine information, not read text, dictionary entries, passwords or keys. Preview a report and choose its recipient before sharing. Saved or shared TXT files remain outside the app until you delete them yourself.
+
+Donations are voluntary. The app can copy the displayed card number, but does not process payments or read bank transactions.

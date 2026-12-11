@@ -1,0 +1,133 @@
+{
+  "version": "0.11.9",
+  "tag": "v0.11.9",
+  "notes": "Автоматический язык интерфейса по телефону: русский, таджикский, английский и персидский. Персидский интерфейс справа налево. Проверка и скачивание обновлений GitHub из приложения с проверкой SHA-256, пакета и подписи. Установку подтверждает Android. Голоса остаются таджикскими. APK подписан тем же ключом, что и 0.11.8; установите поверх основной версии без удаления. Сборка и проверки на компьютере пройдены; на физическом телефоне эта версия ещё не проверена.",
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SadoiTojik-0.11.9-System-Language.apk",
+      "kind": "apk",
+      "size": 22474625,
+      "sha256": "0dfb3413dd44076921e99cfcd7775dd151845fe914d89874173fe959c84e58c5",
+      "parts": [
+        {
+          "path": "archive/parts/9a/9a5201e1e487c92ab7d80efb4f1b3810c818479d5e51690f9e7b368c1e2c65bb.part",
+          "size": 3145728,
+          "sha256": "9a5201e1e487c92ab7d80efb4f1b3810c818479d5e51690f9e7b368c1e2c65bb"
+        },
+        {
+          "path": "archive/parts/9b/9bb5ad1bd15241ea69f074de066f0b39137bc82808c85d3e44e9df8f60ed7549.part",
+          "size": 3145728,
+          "sha256": "9bb5ad1bd15241ea69f074de066f0b39137bc82808c85d3e44e9df8f60ed7549"
+        },
+        {
+          "path": "archive/parts/99/9985031a1318a55bd2912403a178426cf17c0f8f75b902b6ddcd091042bb963e.part",
+          "size": 3145728,
+          "sha256": "9985031a1318a55bd2912403a178426cf17c0f8f75b902b6ddcd091042bb963e"
+        },
+        {
+          "path": "archive/parts/68/68edf6f77b80d17f7f4b9b71aa9d6780446068ddbae8138978c49ed10e192754.part",
+          "size": 3145728,
+          "sha256": "68edf6f77b80d17f7f4b9b71aa9d6780446068ddbae8138978c49ed10e192754"
+        },
+        {
+          "path": "archive/parts/28/28bd433a7216c53221da9a4e801dac35080465812380d6049c2d3a8b9da0da10.part",
+          "size": 3145728,
+          "sha256": "28bd433a7216c53221da9a4e801dac35080465812380d6049c2d3a8b9da0da10"
+        },
+        {
+          "path": "archive/parts/39/393a4eff086057f26c4ad183f1be8e732f142b348e149462fff1e1813333ba50.part",
+          "size": 3145728,
+          "sha256": "393a4eff086057f26c4ad183f1be8e732f142b348e149462fff1e1813333ba50"
+        },
+        {
+          "path": "archive/parts/26/2670e6b4a7dae5f2e74f497b2c65ac2fcd4cabeeaf1896bf20666d33dcc4c331.part",
+          "size": 3145728,
+          "sha256": "2670e6b4a7dae5f2e74f497b2c65ac2fcd4cabeeaf1896bf20666d33dcc4c331"
+        },
+        {
+          "path": "archive/parts/9c/9cc8160003318bf0af8b6e5900aa55e1ca3dc5eb3a2dcd23cb6c858b67069baf.part",
+          "size": 454529,
+          "sha256": "9cc8160003318bf0af8b6e5900aa55e1ca3dc5eb3a2dcd23cb6c858b67069baf"
+        }
+      ],
+      "android_manifest": {
+        "package": "tj.aminjon.sadoi",
+        "versionCode": 37,
+        "versionName": "0.11.9"
+      }
+    },
+    {
+      "name": "SadoiTojik-0.11.9-Source.zip",
+      "kind": "source",
+      "size": 30389780,
+      "sha256": "78885995cf380fdc6f693f4dceada14abf1d33f1a9ad988d00e6c86ade5f7216",
+      "parts": [
+        {
+          "path": "archive/parts/68/6846b79a5ccaac682a76d39cdbd4272b6d84b2086d1623bec888af451652475f.part",
+          "size": 3145728,
+          "sha256": "6846b79a5ccaac682a76d39cdbd4272b6d84b2086d1623bec888af451652475f"
+        },
+        {
+          "path": "archive/parts/f9/f9e815085128fe3e02fa85564574e129932f5858f556b423496907ff264a76f6.part",
+          "size": 3145728,
+          "sha256": "f9e815085128fe3e02fa85564574e129932f5858f556b423496907ff264a76f6"
+        },
+        {
+          "path": "archive/parts/98/98a1cf6f3ba2eb829e0ce1278ad840fdf62b55e8f6060b32c7f319904c5efa2e.part",
+          "size": 3145728,
+          "sha256": "98a1cf6f3ba2eb829e0ce1278ad840fdf62b55e8f6060b32c7f319904c5efa2e"
+        },
+        {
+          "path": "archive/parts/85/855e1c4900c68eb74b1e81573df8fac78ff56c56239c8204b6c0e0d7239e10da.part",
+          "size": 3145728,
+          "sha256": "855e1c4900c68eb74b1e81573df8fac78ff56c56239c8204b6c0e0d7239e10da"
+        },
+        {
+          "path": "archive/parts/51/51846dc2184c8d5ae1de9c66fe71c905ddd6844e9c54fc33d2fba8501bba4e7c.part",
+          "size": 3145728,
+          "sha256": "51846dc2184c8d5ae1de9c66fe71c905ddd6844e9c54fc33d2fba8501bba4e7c"
+        },
+        {
+          "path": "archive/parts/1c/1cbeb3c64bbb9eb825f5cfee080a1d6599b842ed121b8740d73a06dc23b1c317.part",
+          "size": 3145728,
+          "sha256": "1cbeb3c64bbb9eb825f5cfee080a1d6599b842ed121b8740d73a06dc23b1c317"
+        },
+        {
+          "path": "archive/parts/9b/9b5a67f65715c287f2e1194b60218ab26a0ae9dcf2bf15559245e1a2b6847be5.part",
+          "size": 3145728,
+          "sha256": "9b5a67f65715c287f2e1194b60218ab26a0ae9dcf2bf15559245e1a2b6847be5"
+        },
+        {
+          "path": "archive/parts/13/13a96c131da5f6c684efaa55a6c731bbae7d5e5817360c1600d75e80ba5c46de.part",
+          "size": 3145728,
+          "sha256": "13a96c131da5f6c684efaa55a6c731bbae7d5e5817360c1600d75e80ba5c46de"
+        },
+        {
+          "path": "archive/parts/23/238a3e1dda5dbe8dd01841814e0f45f7d131a0c53ec7e2d3c1fb8117f0e60dfc.part",
+          "size": 3145728,
+          "sha256": "238a3e1dda5dbe8dd01841814e0f45f7d131a0c53ec7e2d3c1fb8117f0e60dfc"
+        },
+        {
+          "path": "archive/parts/25/25bc8c5aa104f7bb98c7f5ed76ba440c3765cd72d23d0e06662e758439eabc03.part",
+          "size": 2078228,
+          "sha256": "25bc8c5aa104f7bb98c7f5ed76ba440c3765cd72d23d0e06662e758439eabc03"
+        }
+      ],
+      "source_version": "0.11.9"
+    },
+    {
+      "name": "SadoiTojik-0.11.9-Instructions-RU.txt",
+      "kind": "instructions",
+      "size": 2562,
+      "sha256": "b6073f1a843ebef5b1e802d7b5fe3611d88ee41f37f90c7d3ef0a66407265b62",
+      "parts": [
+        {
+          "path": "archive/parts/b6/b6073f1a843ebef5b1e802d7b5fe3611d88ee41f37f90c7d3ef0a66407265b62.part",
+          "size": 2562,
+          "sha256": "b6073f1a843ebef5b1e802d7b5fe3611d88ee41f37f90c7d3ef0a66407265b62"
+        }
+      ]
+    }
+  ]
+}

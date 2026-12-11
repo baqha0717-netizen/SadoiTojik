@@ -21,14 +21,15 @@ public final class MainActivity extends Activity {
     private final int[] positions=new int[3];private int tab,rate=100,pitch=100;
     private String draft="",statusText="",selectedVoice=LanguagePolicy.FIRDAVS,activeId="";private long utterance;
     private final android.os.Handler handler=new android.os.Handler(android.os.Looper.getMainLooper());
-    private String tr(String ru,String tg){return tajik?tg:ru;}
+    @Override protected void attachBaseContext(android.content.Context base){super.attachBaseContext(UiLanguage.wrap(base));}
+    private String tr(String ru,String tg){return UiLanguage.text(this,ru,tg);}
     private int dp(int n){return ScreenUi.dp(this,n);}
     @Override public void onCreate(Bundle state){
         super.onCreate(state);preferences=getSharedPreferences("sadoi",MODE_PRIVATE);
         if(!preferences.getBoolean("profile_030",false))preferences.edit().putBoolean("profile_030",true).putString("voice",LanguagePolicy.FIRDAVS).putInt("pitch",100).putBoolean("natural_pitch",true).apply();
         // Old paid-edition state is no longer used; an upgrade needs no license.
         getSharedPreferences("paid_license",MODE_PRIVATE).edit().clear().apply();
-        loadSettings();draft=state==null?preferences.getString("text",CheckVoiceActivity.SAMPLE):state.getString("draft",CheckVoiceActivity.SAMPLE);
+        UpdateNotice.maybeCheck(this);loadSettings();draft=state==null?preferences.getString("text",CheckVoiceActivity.SAMPLE):state.getString("draft",CheckVoiceActivity.SAMPLE);
         if(state!=null){tab=Math.max(0,Math.min(2,state.getInt("tab",0)));int[] saved=state.getIntArray("positions");if(saved!=null&&saved.length==3)System.arraycopy(saved,0,positions,0,3);}
         statusText=tr("Запуск синтезатора…","Оғози синтезатор…");buildShell();
         DiagnosticLog.event(this,"MAIN_OPEN","configured_default="+DiagnosticLog.systemEngine(this));
@@ -46,7 +47,7 @@ public final class MainActivity extends Activity {
             });
         }),getPackageName());
     }
-    private void loadSettings(){tajik=preferences.getBoolean("tajik",false);rate=preferences.getInt("rate",100);pitch=preferences.getInt("pitch",100);selectedVoice=LanguagePolicy.selectedVoice(preferences.getString("voice",LanguagePolicy.FIRDAVS));}
+    private void loadSettings(){tajik=UiLanguage.tajik(this);rate=preferences.getInt("rate",100);pitch=preferences.getInt("pitch",100);selectedVoice=LanguagePolicy.selectedVoice(preferences.getString("voice",LanguagePolicy.FIRDAVS));}
     private TextView label(LinearLayout p,String value,int size,boolean heading){TextView t=ScreenUi.text(this,value,size,heading);p.addView(t);return t;}
     private Button action(LinearLayout p,String title,boolean primary,Runnable run){Button b=ScreenUi.button(this,title,primary,run);p.addView(b);return b;}
     private void remember(){if(input!=null)draft=input.getText().toString();if(scroll!=null)positions[tab]=scroll.getScrollY();}
@@ -55,7 +56,7 @@ public final class MainActivity extends Activity {
         LinearLayout header=new LinearLayout(this);header.setGravity(Gravity.CENTER_VERTICAL);header.setPadding(dp(20),dp(12),dp(20),dp(8));
         ImageView mark=new ImageView(this);mark.setImageResource(R.drawable.ic_voices);mark.setImageTintList(ColorStateList.valueOf(ScreenUi.MINT));mark.setBackground(ScreenUi.shape(this,0xff203d47,0));mark.setPadding(dp(12),dp(12),dp(12),dp(12));mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         LinearLayout.LayoutParams emblem=new LinearLayout.LayoutParams(dp(48),dp(48));emblem.setMarginEnd(dp(14));header.addView(mark,emblem);
-        TextView title=ScreenUi.text(this,"Садои тоҷик",25,true);header.addView(title,new LinearLayout.LayoutParams(0,-2,1));root.addView(header);
+        TextView title=ScreenUi.text(this,UiLanguage.choose(this,"Садои тоҷик","Садои тоҷик","SadoiTojik","صدای تاجیک"),25,true);header.addView(title,new LinearLayout.LayoutParams(0,-2,1));root.addView(header);
         scroll=new ScrollView(this);scroll.setFillViewport(true);scroll.setClipToPadding(false);content=new LinearLayout(this);content.setOrientation(1);content.setPadding(dp(20),0,dp(20),dp(24));scroll.addView(content);root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
         LinearLayout nav=new LinearLayout(this);nav.setPadding(dp(6),dp(6),dp(6),dp(6));nav.setBackground(ScreenUi.shape(this,ScreenUi.CARD,ScreenUi.LINE));
         String[] names={tr("Читать","Хондан"),tr("Голоса","Овозҳо"),tr("Настройки","Танзимот")};int[] icons={R.drawable.ic_read,R.drawable.ic_voices,R.drawable.ic_settings};
@@ -93,7 +94,7 @@ public final class MainActivity extends Activity {
         label(content,tr("Голоса","Овозҳо"),26,true);
         LinearLayout card=ScreenUi.card(this,content);ScreenUi.section(this,card,"01",tr("Выбор голоса","Интихоби овоз"));
         RadioGroup group=new RadioGroup(this);group.setOrientation(1);
-        for(String model:LanguagePolicy.MODELS){String name="tg-TJ-"+model;RadioButton b=new RadioButton(this);b.setId(View.generateViewId());b.setTag(name);b.setText(LanguagePolicy.displayName(name,tajik));ScreenUi.radio(this,b);group.addView(b);if(name.equals(selectedVoice))group.check(b.getId());}
+        for(String model:LanguagePolicy.MODELS){String name="tg-TJ-"+model;RadioButton b=new RadioButton(this);b.setId(View.generateViewId());b.setTag(name);b.setText(UiLanguage.voice(this,name));ScreenUi.radio(this,b);group.addView(b);if(name.equals(selectedVoice))group.check(b.getId());}
         group.setOnCheckedChangeListener((g,id)->{View b=g.findViewById(id);if(b==null)return;selectedVoice=LanguagePolicy.selectedVoice((String)b.getTag());preferences.edit().putString("voice",selectedVoice).apply();stop();if(tts!=null)ready=applyVoice();DiagnosticLog.event(this,"VOICE_SETTING","voice="+selectedVoice);});card.addView(group);
         decorate(action(card,tr("Прослушать голос","Гӯш кардани овоз"),true,()->speak(CheckVoiceActivity.SAMPLE,false,true)),R.drawable.ic_play,true);
         decorate(action(card,tr("Остановить пример","Қатъи намуна"),false,this::stop),R.drawable.ic_stop,false);
@@ -107,7 +108,7 @@ public final class MainActivity extends Activity {
         speech.addView(ScreenUi.row(this,tr("Речь и произношение","Нутқ ва талаффуз"),tr("Громкость, скорость, символы и телефоны","Баландии садо, суръат, аломатҳо ва телефонҳо"),R.drawable.ic_tune,()->open(SpeechSettingsActivity.class)));
         speech.addView(ScreenUi.row(this,tr("Паузы и обработка","Таваққуфҳо ва коркард"),tr("Режимы чтения, тембр и обработка","Режимҳои хондан ва садо"),R.drawable.ic_voices,()->open(ReadingSettingsActivity.class)));
         LinearLayout appearance=ScreenUi.card(this,content);ScreenUi.section(this,appearance,"02",tr("Интерфейс","Намуди барнома"));
-        Button language=ScreenUi.row(this,tr("Язык интерфейса: русский","Забони барнома: тоҷикӣ"),tr("Переключить на таджикский","Гузариш ба русӣ"),R.drawable.ic_globe,this::switchInterfaceLanguage);language.setId(interfaceLanguageId);appearance.addView(language);
+        Button language=ScreenUi.row(this,UiLanguage.choose(this,"Язык интерфейса: ","Забони барнома: ","Interface language: ","زبان رابط: ")+UiLanguage.selectedLabel(this),UiLanguage.choose(this,"Автоматически по языку телефона или вручную","Мувофиқи забони телефон ё дастӣ","Follow the phone language or choose manually","مطابق زبان تلفن یا انتخاب دستی"),R.drawable.ic_globe,this::switchInterfaceLanguage);language.setId(interfaceLanguageId);appearance.addView(language);
         LinearLayout data=ScreenUi.card(this,content);ScreenUi.section(this,data,"03",tr("Словарь и данные","Луғат ва маълумот"));
         data.addView(ScreenUi.row(this,tr("Встроенные словари","Луғатҳои дохилӣ"),tr("Проверить, прослушать и исправить добавленные названия","Санҷиш, гӯш кардан ва ислоҳи номҳои иловашуда"),R.drawable.ic_book,()->open(BuiltinDictionaryActivity.class)));
         data.addView(ScreenUi.row(this,tr("Наборы словарей произношения","Маҷмуаҳои луғати талаффуз"),tr("Общие наборы и правила для отдельных голосов","Маҷмуаҳои умумӣ ва қоидаҳои овозҳои алоҳида"),R.drawable.ic_book,()->open(PronunciationActivity.class)));
@@ -122,15 +123,17 @@ public final class MainActivity extends Activity {
         info.addView(ScreenUi.row(this,tr("Справка","Роҳнамо"),tr("Android, Jieshuo и TalkBack","Android, Jieshuo ва TalkBack"),R.drawable.ic_book,()->information("help")));
         info.addView(ScreenUi.row(this,tr("Конфиденциальность","Махфият"),tr("Как хранятся ваши данные","Маълумоти шумо чӣ гуна нигоҳ дошта мешавад"),R.drawable.ic_privacy,()->information("privacy")));
         info.addView(ScreenUi.row(this,tr("О приложении и авторе","Дар бораи барнома ва муаллиф"),"Аминджон Раджабов",R.drawable.ic_info,this::about));
+        info.addView(ScreenUi.row(this,UiLanguage.choose(this,"Обновления GitHub","Навсозиҳои GitHub","GitHub updates","به‌روزرسانی‌های GitHub"),UiLanguage.choose(this,"Проверить и скачать новую версию","Санҷиш ва боргирии нусхаи нав","Check and download a new version","بررسی و دانلود نسخهٔ جدید"),R.drawable.ic_data,()->open(UpdateActivity.class)));
         info.addView(ScreenUi.row(this,tr("Поддержать проект","Дастгирии лоиҳа"),tr("Добровольный донат через Alif","Донати ихтиёрӣ тавассути Alif"),R.drawable.ic_heart,()->open(DonationActivity.class)));
         label(content,tr("Версия ","Нусхаи ")+AppVersion.NAME,14,false).setGravity(Gravity.CENTER);
     }
     private void switchInterfaceLanguage(){
-        remember();tajik=!tajik;preferences.edit().putBoolean("tajik",tajik).apply();
-        statusText=ready?tr("Готово к чтению","Барои хондан омода аст"):tr("Запуск синтезатора…","Оғози синтезатор…");
-        buildShell();
-        View language=findViewById(interfaceLanguageId);
-        if(language!=null)language.post(()->{if(!destroyed)language.performAccessibilityAction(android.view.accessibility.AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS,null);});
+        String[] options=UiLanguage.options(this);int selected=0;
+        for(int i=0;i<UiLanguage.MODES.length;i++)if(UiLanguage.MODES[i].equals(UiLanguage.mode(this)))selected=i;
+        new AlertDialog.Builder(this).setTitle(UiLanguage.choose(this,"Язык интерфейса","Забони барнома","Interface language","زبان رابط"))
+            .setSingleChoiceItems(options,selected,(dialog,which)->{
+                remember();preferences.edit().putString(UiLanguage.KEY,UiLanguage.MODES[which]).apply();dialog.dismiss();recreate();
+            }).setNegativeButton(tr("Отмена","Бекор кардан"),null).show();
     }
     private void samples(){
         String[] names={tr("Таджикский голос","Овози тоҷикӣ"),tr("Знаки пунктуации","Аломатҳои китобат"),tr("Смешанный текст","Матни омехта"),tr("Эмодзи и смайлики","Эмоҷи ва шаклакҳо"),tr("Время и числа","Вақт ва рақамҳо"),tr("Таджикские буквы","Ҳарфҳои тоҷикӣ")};
@@ -157,9 +160,9 @@ public final class MainActivity extends Activity {
     private void decorate(Button button,int icon,boolean primary){
         android.graphics.drawable.Drawable d=getDrawable(icon).mutate();d.setTint(primary?ScreenUi.BG:ScreenUi.MINT);d.setBounds(0,0,dp(24),dp(24));button.setCompoundDrawablesRelative(d,null,null,null);button.setCompoundDrawablePadding(dp(12));
     }
-    private void about(){new AlertDialog.Builder(this).setTitle(tr("О приложении","Дар бораи барнома")).setMessage(tr(
-        "Садои тоҷик\nВерсия "+AppVersion.NAME+"\n\nАвтор приложения: Аминджон Раджабов.",
-        "Садои тоҷик\nНусхаи "+AppVersion.NAME+"\n\nМуаллифи барнома: Аминджон Раджабов."))
+    private void about(){new AlertDialog.Builder(this).setTitle(tr("О приложении","Дар бораи барнома")).setMessage(
+        UiLanguage.choose(this,"Садои тоҷик","Садои тоҷик","SadoiTojik","صدای تاجیک")+"\n"+tr("Версия ","Нусхаи ")+AppVersion.NAME+"\n\n"+
+        UiLanguage.choose(this,"Автор приложения: Аминджон Раджабов.","Муаллифи барнома: Аминджон Раджабов.","App author: Aminjon Rajabov.","سازندهٔ برنامه: امین‌جان رجب‌اف."))
         .setPositiveButton(tr("Закрыть","Пӯшидан"),null).show();}
     @Override protected void onSaveInstanceState(Bundle out){remember();out.putString("draft",draft);out.putInt("tab",tab);out.putIntArray("positions",positions);super.onSaveInstanceState(out);}
     @Override protected void onPause(){remember();preferences.edit().putString("text",draft).apply();super.onPause();}

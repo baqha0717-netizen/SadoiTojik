@@ -22,10 +22,11 @@ public final class DiagnosticsActivity extends Activity {
     private TextView summary,details;
     private String pendingSave="";
     private static final int SAVE=51,BG=0xff0b1422,INK=0xfff5f8fc,MINT=0xff7ee4cf;
-    private String tr(String ru,String tg){return tajik?tg:ru;}
+    @Override protected void attachBaseContext(android.content.Context base){super.attachBaseContext(UiLanguage.wrap(base));}
+    private String tr(String ru,String tg){return UiLanguage.text(this,ru,tg);}
     private int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
     @Override public void onCreate(Bundle state){
-        super.onCreate(state);tajik=getSharedPreferences("sadoi",MODE_PRIVATE).getBoolean("tajik",false);
+        super.onCreate(state);tajik=UiLanguage.tajik(this);
         if(state!=null)pendingSave=state.getString("pendingSave","");
         ScrollView scroll=new ScrollView(this);scroll.setBackgroundColor(BG);scroll.setFillViewport(true);
         LinearLayout body=new LinearLayout(this);body.setOrientation(LinearLayout.VERTICAL);body.setPadding(dp(20),dp(12),dp(20),dp(24));scroll.addView(body);setContentView(scroll);
