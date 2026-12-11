@@ -1,0 +1,61 @@
+{
+  "version": "0.11.2",
+  "tag": "v0.11.2",
+  "notes": "Сохранилась неподписанная сборка. Это архив для разработчика, а не готовый подписанный установщик.",
+  "prerelease": true,
+  "assets": [
+    {
+      "name": "SadoiTojik-0.11.2-UNSIGNED.apk",
+      "kind": "apk",
+      "size": 22395940,
+      "sha256": "59709f2be9bba784053a04c7519809673abe75f824ee6ff62e3dc94d2323293f",
+      "parts": [
+        {
+          "path": "archive/parts/e8/e85eca5af96bd4ac726271230c864b67f20c9a7e23feff2bcffc0619d8b948e3.part",
+          "size": 3145728,
+          "sha256": "e85eca5af96bd4ac726271230c864b67f20c9a7e23feff2bcffc0619d8b948e3"
+        },
+        {
+          "path": "archive/parts/1b/1b35672fe228af5a0ffff4af09c1ca7886c25ff56696c76136c0dd47f49ba564.part",
+          "size": 3145728,
+          "sha256": "1b35672fe228af5a0ffff4af09c1ca7886c25ff56696c76136c0dd47f49ba564"
+        },
+        {
+          "path": "archive/parts/7c/7c9d4b2c264c942dddefedc9325b044309503619ff41c3ca052d06a681ae0c9b.part",
+          "size": 3145728,
+          "sha256": "7c9d4b2c264c942dddefedc9325b044309503619ff41c3ca052d06a681ae0c9b"
+        },
+        {
+          "path": "archive/parts/6c/6c15deb418367c17bcc2f0b63bea628e84b673ccfdc714486a7948f7393c0fd6.part",
+          "size": 3145728,
+          "sha256": "6c15deb418367c17bcc2f0b63bea628e84b673ccfdc714486a7948f7393c0fd6"
+        },
+        {
+          "path": "archive/parts/86/862add8268d99f647b82de519d0de7789ffcc0219d9a545d19539fa2995357b6.part",
+          "size": 3145728,
+          "sha256": "862add8268d99f647b82de519d0de7789ffcc0219d9a545d19539fa2995357b6"
+        },
+        {
+          "path": "archive/parts/16/165f56bbb257975c381cc759856a30c49108f4412615f9e7a931dff246eb6b03.part",
+          "size": 3145728,
+          "sha256": "165f56bbb257975c381cc759856a30c49108f4412615f9e7a931dff246eb6b03"
+        },
+        {
+          "path": "archive/parts/78/782f57c98ab6b1d8c07f7309584d48881c76986c57521600a545078bd043d9cf.part",
+          "size": 3145728,
+          "sha256": "782f57c98ab6b1d8c07f7309584d48881c76986c57521600a545078bd043d9cf"
+        },
+        {
+          "path": "archive/parts/9b/9bac043277d6b36b43075587c9786d72a810344a105613f5cf2a8e69d8308a4c.part",
+          "size": 375844,
+          "sha256": "9bac043277d6b36b43075587c9786d72a810344a105613f5cf2a8e69d8308a4c"
+        }
+      ],
+      "android_manifest": {
+        "versionCode": 30,
+        "versionName": "0.11.2",
+        "package": "tj.aminjon.sadoi"
+      }
+    }
+  ]
+}
